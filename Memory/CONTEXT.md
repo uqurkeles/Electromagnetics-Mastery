@@ -3,17 +3,16 @@
 This repository is the durable reference for the Electromagnetics Mastery learning program.
 
 ## EM LOAD
-
-Read `README.md`, `CURRICULUM.md`, `TEACHING_PROTOCOL.md`, `Memory/STATE.md`, `Memory/OPEN_QUESTIONS.md`, `Memory/DECISIONS.md`, and the latest entries of `Memory/SESSION_LOG.md` using the GitHub connector. Identify the exact next section. If a necessary fact is unverified, say so and retrieve the original source before proceeding. Continue in the established teaching style.
+Read `README.md`, `CURRICULUM.md`, `TEACHING_PROTOCOL.md`, `REFERENCES.md`, `Memory/STATE.md`, `Memory/OPEN_QUESTIONS.md`, `Memory/DECISIONS.md`, and newest entries of `Memory/SESSION_LOG.md` via the GitHub connector. Identify the exact next section. Use approved EM numbering, not an improvised replacement. If source history is uncertain, make that explicit. Continue in Turkish with physical explanation, mathematical derivation, worked examples and applications.
 
 ## EM SAVE
-
-At the end of a lesson, update `Memory/STATE.md`, append an accurate dated checkpoint to `Memory/SESSION_LOG.md`, and update resolved or new questions and decisions when appropriate. Only record material actually covered. Commit changes to GitHub.
+At lesson end, update `Memory/STATE.md`, append a dated and accurate checkpoint to `Memory/SESSION_LOG.md`, and update resolved/open questions and design decisions only as justified by actual work. Record any artifact paths and commit references.
 
 ## EM STATUS
-
-Read the current state and curriculum and report confirmed completed sections, pending tasks, unanswered questions and next lesson. Do not equate plans with completed work.
+Read state and curriculum, report **verified** completed sections, pending tasks, unresolved questions and exact next lesson. Planning is not completion.
 
 ## EM SYNC
+Compare curriculum, state, session log and decisions. Correct inconsistencies based on evidence, without inventing results. Only record simulations/measurements if executed; distinguish conceptual examples from physical results.
 
-Compare the state, session log, question list and curriculum for inconsistencies. Correct duplicates or stale entries only when supported by evidence. Do not invent completion history.
+## Repository scope
+The GitHub repository contains learning notes, reference indexes, simulation code and **user-approved shareable** project artifacts, never copyrighted books or confidential schematics. Existing project repositories may be linked rather than copied.

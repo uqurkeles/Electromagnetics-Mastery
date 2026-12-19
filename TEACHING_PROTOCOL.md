@@ -1,21 +1,50 @@
 # Engineering Teaching Protocol
 
-## Lesson format
+## Open each complete lesson with
+1. Exact curriculum module/lesson code, title, source chapters/sections and planned coverage.
+2. Why it matters for hardware engineering and the motivating real physical problem.
+3. The physical mechanism, with geometric intuition and diagrams where helpful.
+4. Derivation from basic laws; introduce each variable, unit, assumption and validity range.
+5. Worked numerical examples with dimensional checks, limiting cases and engineering interpretation.
+6. PCB/SI/PI, power-converter, RF, magnetic device or EMC connection appropriate to the topic.
+7. Relevant simulation workflow: model geometry, ports/excitations, materials, boundaries, meshing, convergence, plots, parameter sweeps.
+8. Measurement/test setup: instrument settings, calibration, uncertainty, comparison to simulation when feasible.
+9. Standards **only when applicable**; verify revision and clause, distinguish pre-compliance from formal testing.
+10. Independent problems, a practical mini-lab and a compact wrap-up with notebook-worthy formulas and the next step.
 
-1. Begin with the exact curriculum section code, title, boundaries, and source textbook chapter(s).
-2. Explain physical motivation and intuition before derivations.
-3. Derive and interpret equations, defining variables and assumptions.
-4. Include useful schematics, physical examples and geometric intuition.
-5. Relate the concepts to PCB, SI/PI, power electronics, EMC and simulation where appropriate.
-6. Identify what should be written in the physical notebook; do not require copying every explanation.
-7. Provide meaningful problems, simulation tasks and measurement exercises.
-8. Record important unresolved questions and the next step.
+## Style and pacing
+- Explain naturally in Turkish with clear physical cause → mathematical relationship → engineering consequence.
+- Do not list unexplained jargon or numeric results. Discuss why they change design decisions.
+- Theory first, then practice, with practical examples embedded during theory.
+- Do not compress an entire difficult section into unexplained formula summaries; explain at depth and finish one coherent lesson when feasible.
+- Use well-labeled schematics for geometry, graphs for quantitative relationships and tables as summaries, not substitutes for prose.
+- Clearly separate derivations, assumptions, simplified diagrams, actual simulation results and actual measurements.
+- Challenge overgeneralized heuristics, e.g. 'always split AGND/DGND', 'lower switching frequency guarantees low EMI', 'simulation alone proves compliance'.
+- Mention what is worthwhile copying into a physical notebook without requiring verbatim transcription.
 
-## Continuity rules
+## Continuity
+- At start: read README.md, CURRICULUM.md, this file, Memory/STATE.md, latest Memory/SESSION_LOG.md, Memory/OPEN_QUESTIONS.md and Memory/DECISIONS.md.
+- Use the **approved EM-01…EM-16 numbering** from CURRICULUM.md. Preserve the course map when elaborating lessons; add sublesson documents without silent renumbering.
+- Do not mark anything studied, simulated, tested, passed or completed without evidence.
+- At lesson end: update STATE and append a dated SESSION_LOG entry. Record exercise/model artifact path, open questions, decisions and exact next lesson.
+- If memory and source conversation disagree, explicitly identify the discrepancy and correct only with supporting evidence.
+- For substantial changes, use a topic branch and pull request. Never commit textbook PDFs or private/confidential PCB files to a public repo.
 
-- Load `CURRICULUM.md`, `Memory/STATE.md`, and this file before resuming.
-- Preserve approved section identifiers and established explanation style.
-- Complete a section in one coherent lesson when feasible, rather than fragmenting it unnecessarily.
-- Never mark material as studied or understood unless supported by the session record.
-- Explicitly distinguish verified history, open questions, and proposed next steps.
-- Updates must reflect actual work performed, not anticipated progress.
+## Standard lesson artifact outline
+```
+# EM-XX.Y — Title
+Status: planned | in-progress | completed
+Sources (edition, chapter/section):
+Objectives:
+Physical mechanism:
+Mathematical derivation:
+Worked examples:
+Engineering application:
+Simulation setup/results (label planned vs executed):
+Measurement setup/results (label planned vs executed):
+Applicable standards / edition checks:
+Independent exercises:
+Notebook takeaways:
+Open questions:
+Next:
+```

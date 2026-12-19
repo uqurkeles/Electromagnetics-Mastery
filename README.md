@@ -1,31 +1,42 @@
 # Electromagnetics Mastery
 
-An engineering-focused electromagnetics learning repository combining theory, mathematical problem solving, electromagnetic simulation, PCB design, signal and power integrity, and EMC engineering.
+**From Maxwell's equations to PCB layout, electromagnetic simulation, signal and power integrity, power converters and verified EMC engineering.**
 
-## Purpose
+This is a structured **learning and experiment repository**, not a claim that the curriculum or hardware qualification has been completed.
 
-This repository is both a learning workspace and an external memory system for continuing a long-term educational program across AI conversations.
+## Start here
 
-## Learning scope
+| File | Purpose |
+| --- | --- |
+| [CURRICULUM.md](CURRICULUM.md) | Agreed 16-module syllabus, exact EM-01…EM-16 codes, experiments and six capstone umbrellas |
+| [TEACHING_PROTOCOL.md](TEACHING_PROTOCOL.md) | Physical explanations, derivations, numerical examples, simulation and measurement workflow |
+| [REFERENCES.md](REFERENCES.md) | Textbooks, standards, vendor references and simulation tool map |
+| [EXPERIMENTS.md](EXPERIMENTS.md) | 18 planned experiments with measurement and deliverable expectations |
+| [PROJECTS.md](PROJECTS.md) | Six integrated project plans and cross-links to existing hardware |
+| [Memory/STATE.md](Memory/STATE.md) | Verified current position and next lesson |
+| [Memory/CONTEXT.md](Memory/CONTEXT.md) | Commands EM LOAD / EM SAVE / EM STATUS / EM SYNC |
+| [Memory/SESSION_LOG.md](Memory/SESSION_LOG.md) | Evidence-based dated checkpoints |
+| [Memory/OPEN_QUESTIONS.md](Memory/OPEN_QUESTIONS.md) | Unresolved technical questions and access dependencies |
+| [Memory/DECISIONS.md](Memory/DECISIONS.md) | Stable course and design decisions |
 
-- Electromagnetic fundamentals, primarily using Sadiku's *Elements of Electromagnetics*.
-- Transmission lines, electromagnetic waves and field theory.
-- PCB electromagnetic behavior, vias, return current paths and grounding.
-- Signal integrity and power integrity.
-- Conducted and radiated EMI and EMC measurements.
-- Electromagnetic simulation and practical engineering projects.
+## Structure
 
-## Memory system
+1. **EM-01–04:** Electromagnetic mathematics and fields (Sadiku chapters 1–13).
+2. **EM-05:** Numerical EM and field-solver verification (Sadiku chapter 14).
+3. **EM-06–08:** PCB geometries, reference planes/vias, high-speed SI and PDN/PI.
+4. **EM-09–10:** Converter parasitics, high-voltage insulation, magnetics and sensors.
+5. **EM-11–13:** RF/microwave, conducted and radiated EMI, EMC immunity and shielding.
+6. **EM-14–15:** Measurement, calibration, pre-compliance and standards.
+7. **EM-16:** Six real-world integrated engineering projects.
 
-- `CURRICULUM.md`: approved educational program (to be transcribed from the source conversation).
-- `TEACHING_PROTOCOL.md`: stable explanation and lesson conventions.
-- `Memory/STATE.md`: current learning position.
-- `Memory/SESSION_LOG.md`: chronological session checkpoints.
-- `Memory/OPEN_QUESTIONS.md`: unresolved questions.
-- `Memory/DECISIONS.md`: decisions and verified changes.
+## Expected engineering evidence
 
-**Important:** Previous lesson completion and exact curriculum numbering must be verified against the original conversations before being entered. Do not infer completion from general topic familiarity.
+An experiment should record the physical problem, the analytical model, geometry/materials, assumptions, numerical solver/mesh and convergence, parameter sweep, instrument settings and calibration where applicable, actual results and uncertainty, then the engineering design decision. Label anything not yet run as **planned**.
 
-## Copyright and privacy
+## Getting started
 
-Do not commit copyrighted textbook PDFs or private credentials. Cite book titles, editions and relevant chapters instead.
+Read `Memory/STATE.md`: first proposed formal lesson is **EM-01.1**. Confirm source chapters, teach the material and log actual completion only after the lesson.
+
+## Source and IP policy
+
+Do not upload copyrighted textbook PDFs or restricted standards, personal credentials, proprietary schematics, or employer-confidential data. Use bibliographic references, authorized links and independently produced analyses. Simulation and pre-compliance do not constitute formal EMC certification.
