@@ -12,3 +12,10 @@
 - Continue in Turkish with physics → derivation → numerical example → simulation → measurement → applicability of standards → design recommendation.
 - Keep actual lesson-completion evidence separate from course planning.
 - Safety: simulated 400 V half-bridge, and physical high-voltage/immunity tests only in appropriately equipped facilities.
+
+## 2026-12-19 — Portable learning continuity
+- GitHub repository files are the durable cross-chat checkpoint. At new chat: **EM LOAD**; at meaningful checkpoints: **EM SAVE**.
+- Avoid duplicate curricula and unnecessary per-lesson files; maintain the existing `Memory/` state/log/context documents.
+- **EM-01.1 was presented** in ChatGPT, but notebook transcription, PR-001 solutions and assessment success have **not** been verified.
+- In every lesson clearly distinguish **read/learn**, **copy into notebook**, **practice**, **simulation**, **laboratory**, and **critical design guidance**.
+- Record every real progress change with an evidence-backed state update, not an assumption.
