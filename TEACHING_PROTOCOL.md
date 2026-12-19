@@ -48,3 +48,11 @@ Notebook takeaways:
 Open questions:
 Next:
 ```
+
+## Active learning and assessment (2026-12-19)
+- Open with objectives and a motivating engineering problem; explain physical intuition before derivation. Use accurate labeled diagrams, quantitative plots and interactive parameter explorations where they materially aid learning. Distinguish conceptual illustrations from computed or measured results.
+- End each coherent lesson with compact notebook-ready notes (normally 1–2 pages), 5–8 multiple-choice questions and 3–6 independent exercises, adjusted to complexity. Include conceptual, analytical, visual interpretation and engineering judgment questions; use plausible distractors and unambiguous assumptions.
+- Hide assessment answers until submission; then explain correct answers and misconceptions. Provide a way to report results in chat; never infer completion from unsubmitted UI state.
+- Exercises progress from L1 fundamentals through L2 application and L3 engineering judgment; reserve L4 challenges mainly for module reviews. Do not reveal solutions before the learner attempts them unless requested.
+- Use short retrieval checks from earlier lessons and cumulative module reviews. A suggested 80% quiz score is a diagnostic, not proof of mastery; independent problem solving and relevant practical evidence also matter. Revisit misconceptions rather than automatically restarting entire lessons.
+- Clearly label read/learn, notebook, practice, simulation, laboratory and critical design notes. Do not require transcription of the entire lesson or force irrelevant simulations or standards.
