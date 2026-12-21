@@ -18,5 +18,15 @@
 - The next planned lesson is **EM-01.2 — Scalars, Vectors & Fields**.
 - The existing repo files `CURRICULUM.md`, `EXPERIMENTS.md`, `PROJECTS.md`, `REFERENCES.md` and `TEACHING_PROTOCOL.md` were retained; this update reconciles the previous “no lessons confirmed” state with the actual conversation.
 
+## 2026-12-21 — EM-01.1–01.5 continuity checkpoint
+- EM-01.1 revisited; EM-01.2 Scalars, Vectors & Fields; EM-01.3 Vector Addition & Position Vectors; EM-01.4 Dot Product & Cross Product; EM-01.5 Cartesian Coordinates presented. Teaching progress 5/14 in EM-01; mastery and independent work unverified.
+- EM-01.4: projections, dot/cross products, right-hand rule, triple products, magnetic flux and induced voltage, Lorentz force, motor torque, Poynting vector. PR-004 and eight-question check assigned.
+- EM-01.5: fixed Cartesian basis, coordinate surfaces and normals, PCB stackup, spatial vector fields, normal/tangential decomposition, ideal parallel-plate electric field. PR-005 and six-question check assigned. LAB-005 MATLAB quiver/contour code provided, not executed.
+- Sadiku PDF now accessible in project; Chapter 1 vector multiplication and Chapter 2 coordinate-system introduction consulted.
+- Learner explicitly prefers inline Turkish “DEFTERİNE GEÇİR” markers, selective notes, visuals and multiple-choice assessment; keep token use efficient without reducing teaching substance.
+- No verified exercise scores, notebook completion, numerical EM solver runs or physical tests. Prior pending exercises remain open.
+- Next: EM-01.6 Cylindrical & Spherical Coordinates, Sadiku Chapter 2 §§2.3–2.4 (verify sections); point and vector transformations, via/coax/motor examples.
+- Routine checkpoint: update STATE and append SESSION_LOG at each lesson end; do not defer until learner requests it.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
