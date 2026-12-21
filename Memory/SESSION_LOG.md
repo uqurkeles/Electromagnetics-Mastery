@@ -28,5 +28,13 @@
 - Next: EM-01.6 Cylindrical & Spherical Coordinates, Sadiku Chapter 2 §§2.3–2.4 (verify sections); point and vector transformations, via/coax/motor examples.
 - Routine checkpoint: update STATE and append SESSION_LOG at each lesson end; do not defer until learner requests it.
 
+## 2026-12-21 — EM-01.6 taught
+- Sadiku Ch2 §§2.3–2.5, pp32–50: cylindrical/spherical point and vector transformations, atan2, moving orthonormal bases, coordinate surfaces, singularities.
+- Applications: ideal long conductor/via H=I/(2πρ), point charge E=Q/(4πεr²), coax TEM Poynting direction, generator radial/tangential flux components.
+- Inline DEFTERİNE GEÇİR notes; eight-question check and PR-006 five problems assigned (point conversion, vector conversion, via field, point charge, coax Poynting). No submitted answers.
+- LAB-006 MATLAB analytical field visualization code supplied, not executed; no FEA or measurements.
+- Next EM-01.7 Differential Length, Area & Volume, Sadiku §3.2.
+- Learner explicitly requires GitHub checkpoint after every lesson.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
