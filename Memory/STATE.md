@@ -1,15 +1,14 @@
 # Current Learning State
 
-- Checked: **2026-12-19**
+- Checked: **2026-12-21**
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- **EM-01.1 — Introduction to Electromagnetics: explanation delivered in ChatGPT conversation on 2026-12-19.**
-- Distinguish **taught** from **mastered**: EM-01.1 taught, independent exercise solutions not submitted, notebook transcription not confirmed, knowledge check not verified.
-- Module completion: **0 / 16**; within EM-01, first of the planned 14 sublessons has been presented.
-- Next lesson: **EM-01.2 — Scalars, Vectors & Fields**; Sadiku Chapter 1 sections 1.2–1.3, roughly pp. 4–5. Verify the exact text/sections before teaching.
-- Outstanding practice: **PR-001, questions 1–5** (detailed below).
-- No FEA, FDTD, HFSS, PCB, EMC simulation, or laboratory measurement was executed **for this course** during EM-01.1; examples and interactive illustrations were analytical/conceptual.
+- Lessons presented: **EM-01.1–EM-01.5 (5/14)**. Module completion 0/16; mastery not verified.
+- Next lesson: **EM-01.6 — Cylindrical & Spherical Coordinates**.
+- Outstanding: independent exercises and knowledge checks through EM-01.5; LAB-005 not executed.
+- No verified numerical EM simulations or physical measurements for this course.
+
 
 ## Actual EM-01.1 coverage
 - Field definition; scalar vs vector fields; charge and current origins of EM fields.
@@ -41,6 +40,16 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.2 at the agreed teaching depth and notation protocol.
+1. Start EM-01.6 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
+
+## 2026-12-21 — EM-01.1–01.5 continuity checkpoint
+- EM-01.1 revisited; EM-01.2 Scalars, Vectors & Fields; EM-01.3 Vector Addition & Position Vectors; EM-01.4 Dot Product & Cross Product; EM-01.5 Cartesian Coordinates presented. Teaching progress 5/14 in EM-01; mastery and independent work unverified.
+- EM-01.4: projections, dot/cross products, right-hand rule, triple products, magnetic flux and induced voltage, Lorentz force, motor torque, Poynting vector. PR-004 and eight-question check assigned.
+- EM-01.5: fixed Cartesian basis, coordinate surfaces and normals, PCB stackup, spatial vector fields, normal/tangential decomposition, ideal parallel-plate electric field. PR-005 and six-question check assigned. LAB-005 MATLAB quiver/contour code provided, not executed.
+- Sadiku PDF now accessible in project; Chapter 1 vector multiplication and Chapter 2 coordinate-system introduction consulted.
+- Learner explicitly prefers inline Turkish “DEFTERİNE GEÇİR” markers, selective notes, visuals and multiple-choice assessment; keep token use efficient without reducing teaching substance.
+- No verified exercise scores, notebook completion, numerical EM solver runs or physical tests. Prior pending exercises remain open.
+- Next: EM-01.6 Cylindrical & Spherical Coordinates, Sadiku Chapter 2 §§2.3–2.4 (verify sections); point and vector transformations, via/coax/motor examples.
+- Routine checkpoint: update STATE and append SESSION_LOG at each lesson end; do not defer until learner requests it.
