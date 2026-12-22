@@ -36,5 +36,13 @@
 - Next EM-01.7 Differential Length, Area & Volume, Sadiku §3.2.
 - Learner explicitly requires GitHub checkpoint after every lesson.
 
+## 2026-12-22 — EM-01.6 taught
+- Sadiku Chapter 2 §§2.3–2.5: cylindrical and spherical point transformations, atan2 quadrant handling, coordinate singularities, local basis vectors, orthogonal vector transformation matrices and constant-coordinate surfaces/normals.
+- Engineering examples: ideal straight via exterior H field, coax TEM Poynting direction, point charge, short dipole far-field angular dependence, machine air-gap radial/tangential B.
+- Inline notebook markers for transformation equations, basis vectors and surface normals. Eight-question knowledge check and PR-006 assigned: P(-4,3,12) conversions; cylindrical P(6,120°,4) conversions; E=(100,200,50) at phi=30°; 10 A ideal wire at 0.5/1/5 mm; A=10az at theta=60°, phi=45°; Bx=0.6 T, By=0.8 T at phi=30°.
+- LAB-006 MATLAB code for Cartesian-to-cylindrical field components vs angle supplied; not executed. No numerical EM solver or measurement performed. Quiz/exercises not verified.
+- User explicitly requires GitHub checkpoint after EVERY lesson, without reminder. Use inline notebook markers rather than requiring full transcription.
+- Next: EM-01.7 Differential Length, Area and Volume, Sadiku §3.2. Teaching progress 6/14; mastery not verified.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
