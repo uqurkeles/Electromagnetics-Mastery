@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.8 (8/14)**. Module completion 0/16; mastery not verified.
-- Next lesson: **EM-01.9 — Del Operator & Gradient**.
-- Outstanding: independent exercises and knowledge checks through EM-01.8; LAB-005 and LAB-006 not executed.
+- Lessons presented: **EM-01.1–EM-01.9 (9/14)**. Module completion 0/16; mastery not verified.
+- Next lesson: **EM-01.10 — Divergence**.
+- Outstanding: independent exercises and knowledge checks through EM-01.9; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
 
@@ -40,7 +40,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.9 at the agreed teaching depth and notation protocol.
+1. Start EM-01.10 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
 
@@ -83,3 +83,10 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Selective notebook markers and diagrams, angle/flux interactive illustration, five-question knowledge check and PR-008 (nonuniform electrostatic potential, ferrite core flux, conductor H, cylindrical volume charge, 33 µH inductor energy) assigned. No answers or notebook completion verified.
 - No solver run or physical test performed. Earlier labs remain pending.
 - Next: EM-01.9 — Del Operator & Gradient (Sadiku §§3.4–3.5). EM-01 teaching progress 8/14; mastery not verified.
+
+## 2026-12-22 — EM-01.9 taught
+- Sadiku 7th ed. §§3.4–3.5 pp. 69–74 consulted directly. Del operator, scalar gradient in Cartesian/cylindrical/spherical coordinates with metric factors, directional derivative, maximum increase and equipotential normals, derivation of electrostatic E=-grad V and time-varying limitation.
+- Examples: polynomial gradient at (1,2,3), magnitude sqrt(120)=10.95 V/m; uniform potential versus spatial slope; PCB average gap field and edge concentration (not an insulation safety design); coax logarithmic potential and radial field for 100 V, a=1 mm, b=4 mm; Fourier heat conduction analogy.
+- Inline notebook markers, contour/field graphics, directional derivative and gap-field interactive illustrations, five-question quiz and PR-009 assigned (polynomial E, cylindrical log potential, directional derivative, uniform gap, point-charge Coulomb derivation). No submitted answers or notebook verification.
+- No numerical EM solver or physical test executed. Earlier labs pending.
+- Next: EM-01.10 — Divergence (Sadiku §3.6, local divergence first). EM-01 teaching progress 9/14; mastery not verified.
