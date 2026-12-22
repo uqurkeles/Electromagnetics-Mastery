@@ -44,5 +44,12 @@
 - User explicitly requires GitHub checkpoint after EVERY lesson, without reminder. Use inline notebook markers rather than requiring full transcription.
 - Next: EM-01.7 Differential Length, Area and Volume, Sadiku §3.2. Teaching progress 6/14; mastery not verified.
 
+## 2026-12-22 — EM-01.7 taught
+- Sadiku 7th ed., Chapter 3 §3.2, pp. 59–65 consulted directly. Cartesian, cylindrical and spherical differential displacement, oriented surface area and scalar volume; arc-length scale factors, outward normals, radians, general edge-product derivation.
+- Engineering examples: plated via annular area and average current density (0.02553 mm², 78.35 A/mm² at 2 A); coax cylinder lateral area; ideal isotropic radiation sphere and inverse-square power density.
+- Inline notebook markers, geometric illustrations and interactive arc-length visualization provided; five-question knowledge check and PR-007 assigned: Cartesian prism, cylindrical differential volume, cylinder lateral area integral, sphere volume derivation, plated-via current density. Answers and notebook work not verified.
+- No numerical EM simulation or physical measurement executed. Prior LAB-005/006 remain unexecuted.
+- Next: EM-01.8 — Line, Surface & Volume Integrals (Sadiku §3.3). EM-01 teaching progress 7/14; mastery not verified.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
