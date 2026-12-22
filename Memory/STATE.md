@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.6 (6/14)**. Module completion 0/16; mastery not verified.
-- Next lesson: **EM-01.7 — Differential Length, Area & Volume**.
-- Outstanding: independent exercises and knowledge checks through EM-01.6; LAB-005 and LAB-006 not executed.
+- Lessons presented: **EM-01.1–EM-01.7 (7/14)**. Module completion 0/16; mastery not verified.
+- Next lesson: **EM-01.8 — Line, Surface & Volume Integrals**.
+- Outstanding: independent exercises and knowledge checks through EM-01.7; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
 
@@ -40,7 +40,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.7 at the agreed teaching depth and notation protocol.
+1. Start EM-01.8 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
 
@@ -69,3 +69,10 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - LAB-006 MATLAB code for Cartesian-to-cylindrical field components vs angle supplied; not executed. No numerical EM solver or measurement performed. Quiz/exercises not verified.
 - User explicitly requires GitHub checkpoint after EVERY lesson, without reminder. Use inline notebook markers rather than requiring full transcription.
 - Next: EM-01.7 Differential Length, Area and Volume, Sadiku §3.2. Teaching progress 6/14; mastery not verified.
+
+## 2026-12-22 — EM-01.7 taught
+- Sadiku 7th ed., Chapter 3 §3.2, pp. 59–65 consulted directly. Cartesian, cylindrical and spherical differential displacement, oriented surface area and scalar volume; arc-length scale factors, outward normals, radians, general edge-product derivation.
+- Engineering examples: plated via annular area and average current density (0.02553 mm², 78.35 A/mm² at 2 A); coax cylinder lateral area; ideal isotropic radiation sphere and inverse-square power density.
+- Inline notebook markers, geometric illustrations and interactive arc-length visualization provided; five-question knowledge check and PR-007 assigned: Cartesian prism, cylindrical differential volume, cylinder lateral area integral, sphere volume derivation, plated-via current density. Answers and notebook work not verified.
+- No numerical EM simulation or physical measurement executed. Prior LAB-005/006 remain unexecuted.
+- Next: EM-01.8 — Line, Surface & Volume Integrals (Sadiku §3.3). EM-01 teaching progress 7/14; mastery not verified.
