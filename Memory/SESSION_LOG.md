@@ -51,5 +51,12 @@
 - No numerical EM simulation or physical measurement executed. Prior LAB-005/006 remain unexecuted.
 - Next: EM-01.8 — Line, Surface & Volume Integrals (Sadiku §3.3). EM-01 teaching progress 7/14; mastery not verified.
 
+## 2026-12-22 — EM-01.8 taught
+- Sadiku 7th ed., Chapter 3 §3.3 pp. 66–68 consulted directly. Line integral, circulation, oriented surface integral/flux, closed surface outward flux and scalar volume integral; tangential/normal projections and path dependence (A=y ax along three paths).
+- Engineering examples: electrostatic potential difference of parallel plates and coax logarithm; magnetostatic Ampere derivation for infinite straight wire; magnetic flux through tilted surface and motor/transformer FEA; Gauss-law preview; integrated volume charge (40 nC); linear magnetic energy density and W=LI²/2.
+- Selective notebook markers and diagrams, angle/flux interactive illustration, five-question knowledge check and PR-008 (nonuniform electrostatic potential, ferrite core flux, conductor H, cylindrical volume charge, 33 µH inductor energy) assigned. No answers or notebook completion verified.
+- No solver run or physical test performed. Earlier labs remain pending.
+- Next: EM-01.9 — Del Operator & Gradient (Sadiku §§3.4–3.5). EM-01 teaching progress 8/14; mastery not verified.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
