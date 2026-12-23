@@ -79,5 +79,11 @@
 - No numerical EM simulation or physical measurement executed; previous labs pending. Stokes theorem deferred to EM-01.13.
 - Next EM-01.12 — Laplacian (Sadiku §3.8). EM-01 teaching progress 11/14; mastery not verified.
 
+## 2026-12-23 — EM-01.12 taught
+- Sadiku 7th ed. §3.8 pp. 90–92 consulted directly. Scalar Laplacian = divergence of gradient; Cartesian, cylindrical, spherical forms, second derivatives and curvature cancellation, vector Laplacian identity and source-free lossless wave-equation preview.
+- Poisson and Laplace equations derived from electrostatic Gauss law and E=-grad V, constant epsilon assumption and variable scalar epsilon generalization. Examples: polynomial Laplacian, ideal parallel plates solved using boundary conditions (100 V, 2 mm, 50 kV/m), coax logarithmic potential and radial field, spherical radial solution overview.
+- Numerical solver intuition: five-point finite-difference stencil and interactive neighbor average; explicitly distinguished FDM from FEM, no solver run. Notebook markers and five-question check, PR-012 (polynomial, harmonic saddle, plate BVP, spherical 1/r, neighbor average) assigned. No answers or notebook completion verified.
+- Next EM-01.13 — Gauss and Stokes Theorems (Sadiku §§3.6–3.7). EM-01 teaching progress 12/14; mastery not verified; prior labs pending.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
