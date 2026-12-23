@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.11 (11/14)**. Module completion 0/16; mastery not verified.
-- Next lesson: **EM-01.12 — Laplacian**.
-- Outstanding: independent exercises and knowledge checks through EM-01.11; LAB-005 and LAB-006 not executed.
+- Lessons presented: **EM-01.1–EM-01.12 (12/14)**. Module completion 0/16; mastery not verified.
+- Next lesson: **EM-01.13 — Gauss and Stokes Theorems**.
+- Outstanding: independent exercises and knowledge checks through EM-01.12; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
 
@@ -40,7 +40,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.12 at the agreed teaching depth and notation protocol.
+1. Start EM-01.13 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
 
@@ -104,3 +104,9 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Diagrams, interactive rotation field, five-question knowledge check and PR-011 assigned (Cartesian curl, div/curl comparison, wire current density, Faraday curl E, winding EMF). No solutions or notebook completion verified.
 - No numerical EM simulation or physical measurement executed; previous labs pending. Stokes theorem deferred to EM-01.13.
 - Next EM-01.12 — Laplacian (Sadiku §3.8). EM-01 teaching progress 11/14; mastery not verified.
+
+## 2026-12-23 — EM-01.12 taught
+- Sadiku 7th ed. §3.8 pp. 90–92 consulted directly. Scalar Laplacian = divergence of gradient; Cartesian, cylindrical, spherical forms, second derivatives and curvature cancellation, vector Laplacian identity and source-free lossless wave-equation preview.
+- Poisson and Laplace equations derived from electrostatic Gauss law and E=-grad V, constant epsilon assumption and variable scalar epsilon generalization. Examples: polynomial Laplacian, ideal parallel plates solved using boundary conditions (100 V, 2 mm, 50 kV/m), coax logarithmic potential and radial field, spherical radial solution overview.
+- Numerical solver intuition: five-point finite-difference stencil and interactive neighbor average; explicitly distinguished FDM from FEM, no solver run. Notebook markers and five-question check, PR-012 (polynomial, harmonic saddle, plate BVP, spherical 1/r, neighbor average) assigned. No answers or notebook completion verified.
+- Next EM-01.13 — Gauss and Stokes Theorems (Sadiku §§3.6–3.7). EM-01 teaching progress 12/14; mastery not verified; prior labs pending.
