@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.12 (12/14)**. Module completion 0/16; mastery not verified.
-- Next lesson: **EM-01.13 — Gauss and Stokes Theorems**.
-- Outstanding: independent exercises and knowledge checks through EM-01.12; LAB-005 and LAB-006 not executed.
+- Lessons presented: **EM-01.1–EM-01.13 (13/14)**. Module completion 0/16; mastery not verified.
+- Next lesson: **EM-01.14 — Classification of Vector Fields**.
+- Outstanding: independent exercises and knowledge checks through EM-01.13; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
 
@@ -40,7 +40,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.13 at the agreed teaching depth and notation protocol.
+1. Start EM-01.14 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
 
@@ -110,3 +110,10 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Poisson and Laplace equations derived from electrostatic Gauss law and E=-grad V, constant epsilon assumption and variable scalar epsilon generalization. Examples: polynomial Laplacian, ideal parallel plates solved using boundary conditions (100 V, 2 mm, 50 kV/m), coax logarithmic potential and radial field, spherical radial solution overview.
 - Numerical solver intuition: five-point finite-difference stencil and interactive neighbor average; explicitly distinguished FDM from FEM, no solver run. Notebook markers and five-question check, PR-012 (polynomial, harmonic saddle, plate BVP, spherical 1/r, neighbor average) assigned. No answers or notebook completion verified.
 - Next EM-01.13 — Gauss and Stokes Theorems (Sadiku §§3.6–3.7). EM-01 teaching progress 12/14; mastery not verified; prior labs pending.
+
+## 2026-12-23 — EM-01.13 taught
+- Sadiku 7th ed. §§3.6–3.7 consulted directly. Gauss/divergence theorem (volume to closed boundary flux), Stokes theorem (surface curl flux to boundary circulation), cancellation of internal faces/edges, normal orientation and smoothness/topology conditions.
+- Worked verification: A=x ax+2y ay+3z az on unit cube, both flux and volume integral yield 6; A=-y ax+x ay on unit square, both circulation and curl integral yield 2.
+- Derived integral forms of all four Maxwell equations from differential forms for fixed surfaces; spherical point-charge Gauss flux, displacement current capacitor spanning-surface example (100 pF, 1 V/ns = 100 mA), local curl-free exterior wire versus enclosing circulation and multiply connected region.
+- Inline notebook notes, diagrams, interactive Gauss sphere, five-question check and PR-013 assigned (cube, square, enclosed charge, parasitic capacitive current, Faraday disk EMF). No answers or notebook completion verified; no solver or physical measurement.
+- Next EM-01.14 — Classification of Vector Fields (Sadiku §3.9). EM-01 teaching progress 13/14; mastery not verified; prior labs pending.
