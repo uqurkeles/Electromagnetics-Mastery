@@ -85,5 +85,12 @@
 - Numerical solver intuition: five-point finite-difference stencil and interactive neighbor average; explicitly distinguished FDM from FEM, no solver run. Notebook markers and five-question check, PR-012 (polynomial, harmonic saddle, plate BVP, spherical 1/r, neighbor average) assigned. No answers or notebook completion verified.
 - Next EM-01.13 — Gauss and Stokes Theorems (Sadiku §§3.6–3.7). EM-01 teaching progress 12/14; mastery not verified; prior labs pending.
 
+## 2026-12-23 — EM-01.13 taught
+- Sadiku 7th ed. §§3.6–3.7 consulted directly. Gauss/divergence theorem (volume to closed boundary flux), Stokes theorem (surface curl flux to boundary circulation), cancellation of internal faces/edges, normal orientation and smoothness/topology conditions.
+- Worked verification: A=x ax+2y ay+3z az on unit cube, both flux and volume integral yield 6; A=-y ax+x ay on unit square, both circulation and curl integral yield 2.
+- Derived integral forms of all four Maxwell equations from differential forms for fixed surfaces; spherical point-charge Gauss flux, displacement current capacitor spanning-surface example (100 pF, 1 V/ns = 100 mA), local curl-free exterior wire versus enclosing circulation and multiply connected region.
+- Inline notebook notes, diagrams, interactive Gauss sphere, five-question check and PR-013 assigned (cube, square, enclosed charge, parasitic capacitive current, Faraday disk EMF). No answers or notebook completion verified; no solver or physical measurement.
+- Next EM-01.14 — Classification of Vector Fields (Sadiku §3.9). EM-01 teaching progress 13/14; mastery not verified; prior labs pending.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
