@@ -72,5 +72,12 @@
 - No numerical solver or physical measurement executed. Earlier labs pending.
 - Next EM-01.11 — Curl (Sadiku §3.7, local curl before Stokes theorem). EM-01 teaching progress 10/14; mastery not verified.
 
+## 2026-12-23 — EM-01.11 taught
+- Sadiku 7th ed. §3.7 pp. 82–85 consulted directly; local curl definition as circulation per unit area, right-hand direction, Cartesian rectangular-contour derivation, Cartesian/cylindrical/spherical determinant forms; local rotation versus appearance of curved field lines, shear example.
+- Examples: A=-2y ax+2x ay yields 4 az; A=3y ax yields -3 az despite straight field lines; infinite cylindrical DC conductor with uniform current density, H inside/outside and curl H=J inside, zero outside; Ampere-Maxwell and Faraday laws, transformer EMF and electrostatic conservative field, curl grad=0 and div curl=0 identities for smooth fields.
+- Diagrams, interactive rotation field, five-question knowledge check and PR-011 assigned (Cartesian curl, div/curl comparison, wire current density, Faraday curl E, winding EMF). No solutions or notebook completion verified.
+- No numerical EM simulation or physical measurement executed; previous labs pending. Stokes theorem deferred to EM-01.13.
+- Next EM-01.12 — Laplacian (Sadiku §3.8). EM-01 teaching progress 11/14; mastery not verified.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
