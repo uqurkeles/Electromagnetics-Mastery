@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.13 (13/14)**. Module completion 0/16; mastery not verified.
-- Next lesson: **EM-01.14 — Classification of Vector Fields**.
-- Outstanding: independent exercises and knowledge checks through EM-01.13; LAB-005 and LAB-006 not executed.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14)**. Theory coverage complete for EM-01 (1/16 modules taught); full module completion including assessment/lab not verified.
+- Next: **EM-01 cumulative assessment and practice consolidation (recommended); then EM-02.1 — Charge & Coulomb's Law**.
+- Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
 
@@ -40,7 +40,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.14 at the agreed teaching depth and notation protocol.
+1. Offer the EM-01 cumulative assessment and practical consolidation, then EM-02.1 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
 
@@ -117,3 +117,9 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Derived integral forms of all four Maxwell equations from differential forms for fixed surfaces; spherical point-charge Gauss flux, displacement current capacitor spanning-surface example (100 pF, 1 V/ns = 100 mA), local curl-free exterior wire versus enclosing circulation and multiply connected region.
 - Inline notebook notes, diagrams, interactive Gauss sphere, five-question check and PR-013 assigned (cube, square, enclosed charge, parasitic capacitive current, Faraday disk EMF). No answers or notebook completion verified; no solver or physical measurement.
 - Next EM-01.14 — Classification of Vector Fields (Sadiku §3.9). EM-01 teaching progress 13/14; mastery not verified; prior labs pending.
+
+## 2026-12-23 — EM-01.14 taught; EM-01 theory coverage complete
+- Sadiku 7th ed. §3.9 pp. 92–95 consulted directly; classification by divergence/curl, solenoidal fields, irrotational versus globally conservative fields with topology assumptions, both-zero nonuniform examples, general mixed fields, Helmholtz decomposition and boundary/harmonic qualifications.
+- Magnetic vector potential B=curl A_m, general E=-grad V-partial A_m/partial t derived from Faraday; gauge qualification. Engineering links to electrostatics, magnetic circuits, DC conduction, induction, and field solvers.
+- Visual comparisons and interactive mixed radial/rotational field, five-question knowledge check and PR-014 assigned (four classifications and magnetic potential). EM-01 14/14 theory lessons presented; final mastery assessment, independent exercises and labs have not been verified. No numerical EM solver/physical measurement executed. Earlier labs pending.
+- Recommended next: EM-01 cumulative assessment and practical consolidation before EM-02, or proceed to EM-02.1 Charge/Coulomb at learner's choice; do not mark mastery or completed labs without evidence.
