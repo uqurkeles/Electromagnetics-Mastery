@@ -65,5 +65,12 @@
 - No numerical EM solver or physical test executed. Earlier labs pending.
 - Next: EM-01.10 — Divergence (Sadiku §3.6, local divergence first). EM-01 teaching progress 9/14; mastery not verified.
 
+## 2026-12-23 — EM-01.10 taught
+- Sadiku 7th ed. §3.6 pp. 75–78 consulted directly; local divergence only, full divergence theorem deferred to EM-01.13. Net outward flux per unit volume, source/sink/zero divergence, Cartesian differential-box derivation, cylindrical and spherical formulas and geometric factors.
+- Maxwell applications: div D=free volume charge density; div E=rho_v/epsilon for constant scalar permittivity; point charge has zero classical divergence away from singularity; div B=0 and fringing/flux continuity; div J=-partial rho_v/partial t, steady-state current continuity, KCL, 20 nC accumulation example.
+- Inline notebook markers, field diagrams, interactive radial linear field, five-question knowledge check and PR-010 assigned (Cartesian, cylindrical, spherical divergence, charge density, transient charge accumulation). Answers and notebook completion not verified.
+- No numerical solver or physical measurement executed. Earlier labs pending.
+- Next EM-01.11 — Curl (Sadiku §3.7, local curl before Stokes theorem). EM-01 teaching progress 10/14; mastery not verified.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
