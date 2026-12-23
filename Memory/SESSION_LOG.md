@@ -102,5 +102,11 @@
 - Learner chose cumulative level assessment before EM-02. Stage 1: 20 conceptual questions covering field quantities, vector algebra, coordinate systems, integration, gradient/divergence/curl/Laplacian, Gauss/Stokes, field classification and hardware implications. Stage 2: 10 independent written calculation/engineering interpretation problems, to be issued after Stage 1.
 - Assessment initiated; no responses, scores, mastery, lab completion or independent problem solutions verified yet. Next: collect Stage 1 responses and diagnose gaps, then Stage 2. Theory coverage remains 14/14.
 
+## 2026-12-23 — EM-02.1 Electric Charge & Coulomb's Law taught
+- Learner elected to begin EM-02 before completing the EM-01 cumulative assessment; no score or mastery claim. Sadiku 7th ed. §§4.1–4.2 pp. 111–114 consulted directly.
+- Electric charge, neutrality, quantization and conservation; electrostatic point-charge assumptions; Coulomb force magnitude and vector form, source-to-observation displacement, sign and action/reaction, inverse-square intuition, homogeneous dielectric permittivity and superposition. Worked examples: +2 nC and -3 nC separated by 30 mm; Cartesian displacement example; preview F=qE, distinct field versus force and limits of point-charge approximation in PCB/ESD applications.
+- Inline notebook notes, force/charge diagrams and interactive inverse-square visualization; PR-015 independent problems and short knowledge checks assigned. No answers, lab runs or measurements verified.
+- EM-01 14/14 taught with cumulative assessment pending; EM-02 1/16 taught. Next EM-02.2 Electric Field Intensity (Sadiku §§4.2–4.3).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
