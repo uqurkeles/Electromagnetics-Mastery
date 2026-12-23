@@ -5,7 +5,7 @@
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
 - Lessons presented: **EM-01.1–EM-01.14 (14/14)**. Theory coverage complete for EM-01 (1/16 modules taught); full module completion including assessment/lab not verified.
-- Next: **EM-01 cumulative assessment and practice consolidation (recommended); then EM-02.1 — Charge & Coulomb's Law**.
+- Next: **EM-01 cumulative assessment Stage 1 (initiated; awaiting results), then Stage 2 written problems; then EM-02.1 — Charge & Coulomb's Law**.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -123,3 +123,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Magnetic vector potential B=curl A_m, general E=-grad V-partial A_m/partial t derived from Faraday; gauge qualification. Engineering links to electrostatics, magnetic circuits, DC conduction, induction, and field solvers.
 - Visual comparisons and interactive mixed radial/rotational field, five-question knowledge check and PR-014 assigned (four classifications and magnetic potential). EM-01 14/14 theory lessons presented; final mastery assessment, independent exercises and labs have not been verified. No numerical EM solver/physical measurement executed. Earlier labs pending.
 - Recommended next: EM-01 cumulative assessment and practical consolidation before EM-02, or proceed to EM-02.1 Charge/Coulomb at learner's choice; do not mark mastery or completed labs without evidence.
+
+## 2026-12-23 — EM-01 cumulative assessment initiated
+- Learner chose cumulative level assessment before EM-02. Stage 1: 20 conceptual questions covering field quantities, vector algebra, coordinate systems, integration, gradient/divergence/curl/Laplacian, Gauss/Stokes, field classification and hardware implications. Stage 2: 10 independent written calculation/engineering interpretation problems, to be issued after Stage 1.
+- Assessment initiated; no responses, scores, mastery, lab completion or independent problem solutions verified yet. Next: collect Stage 1 responses and diagnose gaps, then Stage 2. Theory coverage remains 14/14.
