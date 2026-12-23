@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.10 (10/14)**. Module completion 0/16; mastery not verified.
-- Next lesson: **EM-01.11 — Curl**.
-- Outstanding: independent exercises and knowledge checks through EM-01.10; LAB-005 and LAB-006 not executed.
+- Lessons presented: **EM-01.1–EM-01.11 (11/14)**. Module completion 0/16; mastery not verified.
+- Next lesson: **EM-01.12 — Laplacian**.
+- Outstanding: independent exercises and knowledge checks through EM-01.11; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
 
@@ -40,7 +40,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Start EM-01.11 at the agreed teaching depth and notation protocol.
+1. Start EM-01.12 at the agreed teaching depth and notation protocol.
 2. PR-001 is still pending; optionally review when the learner submits answers without blocking progress.
 3. Append accurate evidence-backed checkpoint entries and update this state after meaningful teaching/practice.
 
@@ -97,3 +97,10 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Inline notebook markers, field diagrams, interactive radial linear field, five-question knowledge check and PR-010 assigned (Cartesian, cylindrical, spherical divergence, charge density, transient charge accumulation). Answers and notebook completion not verified.
 - No numerical solver or physical measurement executed. Earlier labs pending.
 - Next EM-01.11 — Curl (Sadiku §3.7, local curl before Stokes theorem). EM-01 teaching progress 10/14; mastery not verified.
+
+## 2026-12-23 — EM-01.11 taught
+- Sadiku 7th ed. §3.7 pp. 82–85 consulted directly; local curl definition as circulation per unit area, right-hand direction, Cartesian rectangular-contour derivation, Cartesian/cylindrical/spherical determinant forms; local rotation versus appearance of curved field lines, shear example.
+- Examples: A=-2y ax+2x ay yields 4 az; A=3y ax yields -3 az despite straight field lines; infinite cylindrical DC conductor with uniform current density, H inside/outside and curl H=J inside, zero outside; Ampere-Maxwell and Faraday laws, transformer EMF and electrostatic conservative field, curl grad=0 and div curl=0 identities for smooth fields.
+- Diagrams, interactive rotation field, five-question knowledge check and PR-011 assigned (Cartesian curl, div/curl comparison, wire current density, Faraday curl E, winding EMF). No solutions or notebook completion verified.
+- No numerical EM simulation or physical measurement executed; previous labs pending. Stokes theorem deferred to EM-01.13.
+- Next EM-01.12 — Laplacian (Sadiku §3.8). EM-01 teaching progress 11/14; mastery not verified.
