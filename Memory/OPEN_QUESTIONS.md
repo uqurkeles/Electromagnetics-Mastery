@@ -1,9 +1,13 @@
 # Open Questions
 
 ## Current teaching/learning tasks
-- **PR-001:** Five independent EM-01.1 problems assigned; no submitted solutions or verified results yet. Detailed questions are preserved in `Memory/STATE.md`.
-- EM-01.1 handwritten notebook notes not confirmed as transcribed.
-- EM-01.1 interactive knowledge check responses not verified; lesson was delivered, not yet demonstrated as mastered.
+- EM-01: all 14 lessons presented; 20-question cumulative assessment assigned, no responses; written stage pending. LAB-005/006 not executed.
+- EM-02: all 16 lessons presented plus closure supplement (dipole field, analytical 2D Laplace example, microstrip fringing, high-k/piezo/supercapacitor overview). First 10-question diagnostic assigned; no submitted result; written derivation and engineering stage pending.
+- PR-001–030 and lesson knowledge checks/notebook transcription unverified. Prioritize correction based on diagnostic gaps rather than repeating all lessons.
+- Pending electrostatic practical checkpoint A: Maxwell/Q3D plate/trace capacitance, electric-field distribution/fringing, dielectric and gap sweeps, field/energy-derived C and mesh convergence.
+- Pending electrostatic practical checkpoint B: one induction/shielding model comparing grounded and floating conductor boundary conditions. No actual numerical FEA/physical results yet. EM-02.12 educational FDM is recorded separately.
+- Advanced multi-boundary image cases and general Fourier boundary-value practice optional; graphene and RF MEMS deferred. Full PCB microstrip extraction EM-04/06.
+- Next theory: EM-03.1; keep prior diagnostics open while advancing. Use Maxwell / LTspice and related tools as appropriate; no FEMM/MATLAB required.
 
 ## Current practical dependencies
 - Confirm what simulation licenses are available (HFSS, SIwave, Q3D, Maxwell, Icepak, EMC Plus) before planning large jobs.
