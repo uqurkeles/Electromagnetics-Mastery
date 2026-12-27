@@ -4,10 +4,10 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.11 (11/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.12 — Poisson & Laplace Equations**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.12 (12/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.13 — Capacitance & Resistance**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
-- No verified numerical EM simulations or physical measurements for this course.
+- Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
 
 ## Actual EM-01.1 coverage
@@ -185,3 +185,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §5.9 pp. 198–204 consulted directly. Normal/tangential vector decomposition, electrostatic E_t continuity via infinitesimal Stokes loop, jump n·(D2-D1)=sigma_free via Gaussian pillbox with n from medium 1 to 2; bound versus free charge, ordinary potential continuity. For linear isotropic dielectrics with no free interface charge, epsilon1 E1n=epsilon2 E2n, tan(theta2)/tan(theta1)=epsilon2/epsilon1 (angles measured from normal); interactive quantitative field-vector comparison.
 - Electrostatic conductor–dielectric conditions E_inside=0, V constant, E_t=0, D_n=free surface charge, distinction from finite-conductivity DC; steady-state normal J continuity and clarification div J=0 does not mean J=0. Two-layer series dielectric example (100 V, 0.8 mm FR-4 eps_r=4, 0.2 mm air) derived D and voltage sharing; illustrative field values E_FR4=62.5 kV/m, E_air=250 kV/m, 50 V across each. No insulation safety rating implied. Notebook summary, PR-025 and short knowledge check assigned, unverified. Analytical illustrations only, no FEA or measurement.
 - EM-01 assessment pending; EM-02 theory 11/16 presented. Next EM-02.12 — Poisson & Laplace Equations.
+
+## 2026-12-27 — EM-02.12 Poisson & Laplace Equations taught
+- Sadiku 7th ed. §§6.1–6.3 pp. 225–228 consulted directly. Derived div(epsilon grad V)=-rho_f from Gauss law and E=-grad V; homogeneous Poisson/Laplace forms, curvature and field interpretation, variable-permittivity interface distinction, 1D parallel-plate boundary-value solution (0–100 V across 2 mm, E=-50 kV/m), uniform free-volume-charge solution, Dirichlet/Neumann and uniqueness/reference qualification.
+- Derived five-point finite-difference stencil from central second derivatives; 2D educational homogeneous square domain 10 mm × 10 mm, 11×11 nodes, epsilon_r=4, top boundary 100 V except grounded corners, other edges zero, 250 Gauss–Seidel sweeps. Python verification: center 24.9999999996 V for rho=0; 45.6395089750 V for rho=100 microC/m³; maximum unscaled stencil residual 9.0e-11 V and 1.54e-10 V respectively. Interactive equivalent educational FDM heatmap; not an ANSYS/FEM or physical measurement, discretization error and ideal boundary discontinuities remain. Explained conceptual FEM workflow and DC conduction analog.
+- Notebook summary, PR-026 and knowledge check assigned; answers not verified. EM-01 assessment pending; EM-02 theory 12/16 presented. Next EM-02.13 — Capacitance & Resistance.
