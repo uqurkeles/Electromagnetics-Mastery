@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.3 (3/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.4 — Gauss's Law**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.4 (4/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.5 — Electric Potential & Voltage**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -145,3 +145,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Ideal parallel plates, 100 V, 1 mm gap, 10 cm²: fixed-charge vs fixed-voltage dielectric insertion; interactive analytical comparison, no actual ANSYS simulation or measurements. Notebook markers, PR-017 and knowledge check assigned, not verified.
 - Learner explicitly requested that future formulas be explained from physical principles, with assumptions and intermediate mathematical steps rather than given as memorized results. Keep this as a standing teaching preference.
 - EM-01 cumulative assessment still pending; EM-02 theory 3/16 presented. Next EM-02.4 Gauss's Law (Sadiku §4.5 and symmetric applications).
+
+## 2026-12-27 — EM-02.4 Gauss's Law taught
+- Sadiku 7th ed. §§4.5–4.6 pp. 132–139 consulted directly. Integral Gauss law from Coulomb field on sphere and solid angle, superposition, exterior sources and nonzero field with zero net flux; differential form from divergence theorem. Distinction between universal flux law and symmetry needed to extract fields directly.
+- Derived fields for infinite line (cylindrical surface), infinite planar sheet (pillbox), uniformly volume-charged sphere interior/exterior. Coax ideal TEM/electrostatic cross-section example with equal opposite conductor charge; electric field concentration near inner conductor. Interactive sphere radius/charge/flux visualization, analytical only. Notebook notes, PR-018 and conceptual checks assigned; no submitted answers or physical/FEA validation.
+- EM-01 assessment remains pending; EM-02 theory 4/16 presented. Next EM-02.5 Electric Potential & Voltage. Continue physical and mathematical derivations for each new formula.
