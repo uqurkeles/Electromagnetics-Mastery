@@ -144,5 +144,10 @@
 - Derived D=epsilon0 E+P from Gauss law with free and bound charge, linear isotropic susceptibility P=epsilon0 chi_e E and epsilon_r=1+chi_e; fixed-voltage parallel-plate FR-4 idealization example (100 V, 1 mm, epsilon_r=4). Interactive illustrative atom, surface-normal and one-dimensional P-gradient diagrams, not numerical FEA or measurement. Notebook notes, PR-022 and short knowledge check assigned; answers not verified.
 - EM-01 assessment remains pending; EM-02 theory 8/16 presented. Next EM-02.9 — Permittivity & Dielectric Strength.
 
+## 2026-12-27 — EM-02.9 Permittivity & Dielectric Strength taught
+- Sadiku 7th ed. §§5.6–5.7, pp. 190–192 consulted directly. Absolute/relative permittivity and susceptibility, D=epsilon E for linear isotropic dielectrics, fixed-charge versus fixed-voltage dielectric insertion derived from Gauss law and voltage; ideal parallel-plate interactive comparison. Dielectric breakdown physical mechanisms and E_bd versus V_bd=E_bd d under uniform-field approximation; nonuniform fields, defects, humidity, temperature, time dependence. Typical illustrative dielectric constants; no real insulation rating or safety clearance derived.
+- Linear, homogeneous and isotropic material distinctions; frequency-dependent polarization and complex permittivity/loss tangent preview, dielectric loss derivation from sinusoidal displacement current and equivalent lossy capacitor; hardware links to PCB stack-up, MLCC DC bias, SI and dielectric loss. Notebook summary, PR-023 and conceptual knowledge check assigned, not verified. Analytical visualizations only; no verified simulation or physical test.
+- EM-01 assessment remains pending; EM-02 theory 9/16 presented. Next EM-02.10 — Current Density & Conductivity.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
