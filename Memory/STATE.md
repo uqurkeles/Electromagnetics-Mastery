@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.4 (4/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.5 — Electric Potential & Voltage**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.5 (5/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.6 — Electric Field Energy**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -150,3 +150,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §§4.5–4.6 pp. 132–139 consulted directly. Integral Gauss law from Coulomb field on sphere and solid angle, superposition, exterior sources and nonzero field with zero net flux; differential form from divergence theorem. Distinction between universal flux law and symmetry needed to extract fields directly.
 - Derived fields for infinite line (cylindrical surface), infinite planar sheet (pillbox), uniformly volume-charged sphere interior/exterior. Coax ideal TEM/electrostatic cross-section example with equal opposite conductor charge; electric field concentration near inner conductor. Interactive sphere radius/charge/flux visualization, analytical only. Notebook notes, PR-018 and conceptual checks assigned; no submitted answers or physical/FEA validation.
 - EM-01 assessment remains pending; EM-02 theory 4/16 presented. Next EM-02.5 Electric Potential & Voltage. Continue physical and mathematical derivations for each new formula.
+
+## 2026-12-27 — EM-02.5 Electric Potential & Voltage taught
+- Sadiku 7th ed. §§4.7–4.8 pp. 141–149 consulted directly. Physical voltage as potential energy per unit charge, work and sign derivation V_B-V_A=-integral E·dl, gravity analogy and differences for negative charge, reference potential and voltmeter polarity, battery charge separation by chemistry. Scalar potential of a point charge and superposition, gradient E=-grad V, equipotentials, electrostatic path independence and curl E=0, Faraday time-varying limitation.
+- Parallel plates E=V/d derived from uniform-field line integral; interactive analytical voltage/field/measurement point visualization. Coax radial field integrated to logarithmic voltage, example 10 V, a=1 mm, b=4 mm. Notebook notes, PR-019 and knowledge check assigned; no exercise results, numerical solver or physical measurements verified.
+- EM-01 assessment remains pending; EM-02 theory 5/16 presented. Next EM-02.6 Electric Field Energy.
