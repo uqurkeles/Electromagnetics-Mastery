@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.13 (13/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.14 — Method of Images**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.14 (14/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.15 — Electrostatic Shielding**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
@@ -195,3 +195,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §6.5 pp. 249–255 consulted directly. C=Q/V from electric flux integral and potential difference, field extraction workflow, parallel plate derivation C=epsilon A/d, i=C dv/dt, interactive PCB overlap geometry and displacement-current calculator (100 mm², 0.2 mm, eps_r=4, 17.71 pF and 354.2 mA at 20 V/ns). Idealized coupling, not measured EMI. Coaxial and spherical capacitance derived from Gauss law and radial voltage integral; coax per-unit-length example a=0.5 mm, b=1.5 mm, eps_r=2.1, C'=106.34 pF/m. Series dielectric and parallel area capacitance geometry.
 - Resistance derived from field/current integrals and local Ohm law, uniform path R=l/(sigma A), radial coaxial dielectric leakage R=ln(b/a)/(2 pi sigma L). Conductance-capacitance analogy RC=epsilon/sigma specifically for matching electrode geometry and homogeneous medium, not copper series resistance times arbitrary capacitor. Energy-based capacitance and Joule-loss resistance extraction, multiconductor capacitance matrix preview, lumped approximation limits. Notebook notes, PR-027 and short knowledge check assigned; answers unverified. Analytical calculation only; prior educational FDM verified, no external FEA or physical measurement.
 - EM-01 assessment pending; EM-02 theory 13/16 presented. Next EM-02.14 — Method of Images.
+
+## 2026-12-27 — EM-02.14 Method of Images taught
+- Sadiku 7th ed. §6.6 pp. 266–271 consulted directly. Grounded infinite conducting plane, electrostatic induction and image charge -q at mirrored location; potential cancellation on plane and uniqueness justification; validity only in physical upper half-space. Derived normal field and induced surface charge sigma_s(r)=-qh/[2 pi (r²+h²)^(3/2)], integrated total induced charge -q; attractive force q²/(16 pi epsilon h²) from real/image separation 2h. Example q=1 nC, h=10 mm in air: peak |sigma_s|=1.592 microC/m², force 22.47 microN. Interactive distance-dependent surface-charge profile; analytical only.
+- Thin-wire over grounded plane approximate capacitance per unit length 2 pi epsilon/ln(2h/a) for h>>a; distinction from exact uniform-medium cylinder formula using acosh(h/a); qualitative PCB plane geometry, field confinement and electrostatic versus dynamic return currents. Limits for finite, isolated, different dielectric or nonzero-potential conductors. Notebook notes, PR-028 and short knowledge check assigned; answers unverified. No external FEA or physical measurement.
+- EM-01 assessment pending; EM-02 theory 14/16 presented. Next EM-02.15 — Electrostatic Shielding.
