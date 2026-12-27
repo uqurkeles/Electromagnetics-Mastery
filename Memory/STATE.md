@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.16 (16/16)**. EM-01 and EM-02 theory complete; cumulative assessments, independent exercises and labs unverified.
-- Next: **EM-03.1 — Magnetic Field Origin** (Sadiku Ch7 §7.1), following EM-01/02 coverage audit and short supplement. Both module assessments remain pending; collect EM-02 diagnostic answers and follow up on gaps when provided.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.16 (16/16); EM-03.1 (1/18)**. EM-01/02 theory complete; assessments, independent exercises and labs pending verification.
+- Next: **EM-03.2 — Biot–Savart's Law** (Sadiku Ch7 §7.2). User is completing earlier gaps and electrostatic APPs in another chat; preserve verified evidence across chats, do not block theory.
 - Outstanding: independent PR-001–030, knowledge checks, EM-01/02 cumulative assessments, and external FEA/labs (including LAB-005/006) unverified. See OPEN_QUESTIONS.md for compact backlog.
 - Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
@@ -41,7 +41,7 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Real high-voltage and immunity tests only with appropriate laboratory equipment/safety arrangements.
 
 ## Immediate continuation
-1. Next theory EM-03.1 — Magnetic Field Origin. Use the six-block plan in the latest audit below.
+1. Next theory EM-03.2 — Biot–Savart's Law. Use the six-block plan in the latest audit below.
 2. Keep outstanding EM-01/02 diagnostics and practical checkpoints open; selectively remediate misconceptions when answers are submitted. Do not require exercises from all 30 lessons before proceeding.
 3. Append evidence-backed checkpoint entries and update this state after each lesson.
 
@@ -218,3 +218,9 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - EM-03 plan retains all 18 approved codes. Six study blocks: (1) 3.1–3.5 magnetic sources, Biot–Savart, Ampere, H/B/flux and static Maxwell equations; (2) 3.6–3.7 permeability and scalar/vector potentials (including assumptions, topology, and gauge; §7.8 derivations); (3) 3.8–3.10 Lorentz force, torque, dipoles; (4) 3.11–3.13 microscopic magnetization, material classification, B–H/hysteresis/saturation and magnetic boundaries; (5) 3.14–3.17 reluctance, self/mutual/partial inductance, energy/co-energy, air gap/leakage; (6) 3.18 Maxwell stress tensor and cumulative assessment. Hall-effect application and levitation can be briefly tied to force/sensors; specialist SQUID/polywell and lightning topics optional/deferred.
 - Reuse the learner's E42/21/20 N87 and synchronous-generator work as contexts rather than blindly repeating all MAG-05 simulations; consult actual artifacts before transfer of verified results. Prioritize field/return-current geometry, field-to-circuit extraction, force calculation and magnetic sensors; frequency-dependent losses, Faraday and waves are later-module topics. Integration checkpoints: analytically calibrated loop/straight conductor, air-gap inductance vs energy and force, and one PCB send/return loop or generator/Hall sensor field case. Real simulations not performed by this audit.
 - Proposed pacing only: roughly 7–11 h active study and 2–4 h additional initial applied work if tools/models are ready; recalibrate after first two lessons using actual focused time, not assumed elapsed time. Next theory EM-03.1, with diagnostic gaps carried as open tasks rather than blocked progression. Keep per-lesson state/log updates.
+
+## 2026-12-27 — EM-03.1 Magnetic Field Origin taught
+- Sadiku 7th ed. §7.1 pp. 297–298 consulted directly. Magnetic fields of moving charge, steady volume/line currents, neutral current-carrying conductors and conventional current versus electron drift; reference-frame distinction (an individual moving charge generally has a time-varying spatial field at a fixed observer, whereas a steady current distribution gives magnetostatic fields).
+- Microscopic magnetic moments (electron spin and orbital contributions, spin not literal classical rotation), domains and macroscopic permanent magnetization without external conduction current. Previewed H and B (A/m, T), B=mu0(H+M) in SI and B=mu H in linear isotropic media; free-current curl H and divergence B in magnetostatics. Magnetic field lines are illustrative, not material trajectories; B flux has zero net through a closed surface.
+- Long straight wire analytical preview from magnetostatic Ampere integral and cylindrical symmetry, H=I/(2 pi r), B=mu0 I/(2 pi r) in air; 5 A at 5 mm gives 200 microT. Interactive signed current/distance and right-hand circulation calculator, ideal infinite wire only. Opposing send/return currents add fields between wires and partially cancel outside; DC field geometry preview, not a high-frequency return-current or EMI analysis.
+- Notebook notes, five conceptual checks and PR-031 assigned; no answers or new external numerical solver/measurements verified. User explicitly elects to complete EM-01/02 gaps and electrostatic APPs in another chat; keep prior tasks open until that chat supplies actual evidence, do not block EM-03. Next EM-03.2 — Biot–Savart's Law (Sadiku §7.2).
