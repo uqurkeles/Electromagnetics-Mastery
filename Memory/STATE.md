@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.15 (15/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.16 — Electrostatic Discharge (ESD)**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.16 (16/16)**. EM-01 and EM-02 theory complete; cumulative assessments, independent exercises and labs unverified.
+- Next: **EM-02 cumulative assessment / EM-03.1 — Magnetic Field Origin**. EM-01 and EM-02 assessments remain pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
@@ -205,3 +205,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §5.9 pp. 202–203 consulted directly; Ott Ch6 and Paul Ch10 identified from uploaded tables of contents for later EMC shielding. Electrostatic induction and conducting equipotential; charge-free closed cavity E=0 proved from Laplace/uniqueness, grounded versus floating potential distinction. Internal charge case Gauss law gives inner surface -q; initially neutral isolated enclosure outer +q, ideal grounded enclosure with no external sources zero exterior field.
 - Capacitive coupling and grounded guard/shield model, floating shield capacitive divider and ideal grounding distinction; explicit two-node incremental charge conservation, direct residual coupling and loading assumptions. Interactive 5 V step example with 2 pF direct, 20 pF load, shield case 4 pF per coupling and 0.05 pF residual: unshielded 454.5 mV, ideal grounded 10.40 mV, floating 464.9 mV. Illustrative lumped model only, not a universal enclosure shielding result. Shield effectiveness field ratio 20 log10(E_unshielded/E_shielded), limits for conductive/magnetic coupling, openings and high-frequency bonding; no actual EMC ratings or measurements.
 - Notebook summary, PR-029 and knowledge check assigned; answers unverified. EM-01 assessment pending; EM-02 theory 15/16 presented. Next EM-02.16 — Electrostatic Discharge (ESD).
+
+## 2026-12-27 — EM-02.16 ESD fundamentals taught; EM-02 theory coverage complete
+- Henry Ott, Electromagnetic Compatibility Engineering Ch15 pp. 580–605 consulted directly, linked to Sadiku electrostatic energy, permittivity/breakdown, conduction and relaxation. Charge separation/contact electrification, environment-dependent body capacitance, Q=CV and W=CV²/2; illustrative 100 pF, 2 kV, 200 nC, 0.2 mJ. RC discharge equation from KCL, V=V0 exp(-t/RC), I=V0/R exp(-t/RC); 1.5 kOhm example gives 1.333 A initial current, 150 ns time constant. Interactive normalized discharge model, not standardized waveform or physical test.
+- Component HBM/CDM vs equipment-level IEC 61000-4-2 scope preview (no edition or test levels specified), breakdown, device damage/upset, TVS conceptual clamp, parasitic L di/dt example 5 nH × 2 A/ns = 10 V; connector-to-protection return-path geometry and shielding. No homemade/high-voltage experiment proposed. PR-030 and conceptual check assigned, answers unverified.
+- EM-01 14/14 and EM-02 16/16 theory lessons presented; neither module has verified cumulative mastery assessment or completed lab requirements. Educational FDM verified in EM-02.12 only; no external FEA/physical measurements. Suggested EM-02 cumulative assessment and analytical/practical consolidation; next theory EM-03.1 Magnetic Field Origin (Sadiku Ch7), per approved curriculum.
