@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.5 (5/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.6 — Electric Field Energy**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.6 (6/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.7 — Conductors & Insulators**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -155,3 +155,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §§4.7–4.8 pp. 141–149 consulted directly. Physical voltage as potential energy per unit charge, work and sign derivation V_B-V_A=-integral E·dl, gravity analogy and differences for negative charge, reference potential and voltmeter polarity, battery charge separation by chemistry. Scalar potential of a point charge and superposition, gradient E=-grad V, equipotentials, electrostatic path independence and curl E=0, Faraday time-varying limitation.
 - Parallel plates E=V/d derived from uniform-field line integral; interactive analytical voltage/field/measurement point visualization. Coax radial field integrated to logarithmic voltage, example 10 V, a=1 mm, b=4 mm. Notebook notes, PR-019 and knowledge check assigned; no exercise results, numerical solver or physical measurements verified.
 - EM-01 assessment remains pending; EM-02 theory 5/16 presented. Next EM-02.6 Electric Field Energy.
+
+## 2026-12-27 — EM-02.6 Electric Field Energy taught
+- Sadiku 7th ed. §4.10 pp. 154–158 consulted directly. Charge assembly and electric potential energy, derivation C=epsilon A/d from Gauss/material/potential relations, incremental charging work dW=Vdq and factor 1/2, W=Q²/(2C)=QV/2=CV²/2. General charge-energy integral and transformation via divergence product identity and vanishing far boundary term to volume field-energy integral; linear lossless nondispersive dielectric energy density u=E·D/2, units and analogy with magnetic energy. Point charge self-energy qualification.
+- Analytical interactive capacitor charging Q-V energy area and source energy/resistor loss distinction, PCB field energy example (36 V, 0.2 mm, A=100 mm², epsilon_r=4) and 470 µF/48 V DC bus example. PR-020 and short knowledge check assigned; no submitted answers, physical tests or numerical solver verification.
+- EM-01 assessment remains pending; EM-02 theory 6/16 presented. Next EM-02.7 Conductors & Insulators.
