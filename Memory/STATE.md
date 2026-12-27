@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.6 (6/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.7 — Conductors & Insulators**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.7 (7/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.8 — Polarization**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -160,3 +160,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §4.10 pp. 154–158 consulted directly. Charge assembly and electric potential energy, derivation C=epsilon A/d from Gauss/material/potential relations, incremental charging work dW=Vdq and factor 1/2, W=Q²/(2C)=QV/2=CV²/2. General charge-energy integral and transformation via divergence product identity and vanishing far boundary term to volume field-energy integral; linear lossless nondispersive dielectric energy density u=E·D/2, units and analogy with magnetic energy. Point charge self-energy qualification.
 - Analytical interactive capacitor charging Q-V energy area and source energy/resistor loss distinction, PCB field energy example (36 V, 0.2 mm, A=100 mm², epsilon_r=4) and 470 µF/48 V DC bus example. PR-020 and short knowledge check assigned; no submitted answers, physical tests or numerical solver verification.
 - EM-01 assessment remains pending; EM-02 theory 6/16 presented. Next EM-02.7 Conductors & Insulators.
+
+## 2026-12-27 — EM-02.7 Conductors & Insulators taught
+- Sadiku 7th ed. §§5.2–5.4 consulted directly. Mobile vs bound charge, conductor/semiconductor/insulator distinctions, isolated conductor polarization and electrostatic equilibrium, macroscopic E=0, bulk net free charge density=0 from Gauss law, equipotential from E=-grad V, tangential E=0 and normal external D=free surface charge density via pillbox (boundary conditions preview). Distinguish steady DC current in finite-conductivity metal from electrostatic equilibrium; E=J/sigma, R=l/(sigma A), voltage drop and Joule heating with 50 mm × 2 mm × 35 µm copper trace at 5 A, sigma=5.8e7 S/m. Surface charges sustain driving field.
+- Interactive schematic electrostatic induction and analytical PCB trace DC resistance/field/loss calculator; no real FEA, temperature rise prediction or measurements. Notebook notes, PR-021 and knowledge check assigned; answers not verified.
+- EM-01 assessment remains pending; EM-02 theory 7/16 presented. Next EM-02.8 Polarization.
