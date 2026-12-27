@@ -1,11 +1,11 @@
 # Current Learning State
 
-- Checked: **2026-12-23**
+- Checked: **2026-12-27**
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1 (1/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.2 — Electric Field Intensity**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.2 (2/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.3 — Electric Flux Density D**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -133,3 +133,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Electric charge, neutrality, quantization and conservation; electrostatic point-charge assumptions; Coulomb force magnitude and vector form, source-to-observation displacement, sign and action/reaction, inverse-square intuition, homogeneous dielectric permittivity and superposition. Worked examples: +2 nC and -3 nC separated by 30 mm; Cartesian displacement example; preview F=qE, distinct field versus force and limits of point-charge approximation in PCB/ESD applications.
 - Inline notebook notes, force/charge diagrams and interactive inverse-square visualization; PR-015 independent problems and short knowledge checks assigned. No answers, lab runs or measurements verified.
 - EM-01 14/14 taught with cumulative assessment pending; EM-02 1/16 taught. Next EM-02.2 Electric Field Intensity (Sadiku §§4.2–4.3).
+
+## 2026-12-27 — EM-02.2 Electric Field Intensity taught
+- Sadiku 7th ed. §§4.2–4.3 pp. 114–124 consulted directly. Test-charge limit, E versus force and sign, point charge vector field, superposition, continuous line/surface/volume charge and density units, source versus observation coordinates and Coulomb integral. Infinite line (1/rho) derivation and isolated infinite sheet (constant field), ideal opposite-charge parallel sheets and finite-geometry limitations.
+- Examples: 5 nC at 20 mm in vacuum (112.4 kV/m); -2 nC test charge (-224.75 microN radial); ideal line and PCB/parallel-plate approximation. Interactive two-point-charge vector field in vacuum (charges at ±30 mm, 2 nC), selectable polarity and probe with exact analytical E components; illustrative visualization, no numerical FEA or measurement. Inline notebook markers, short quiz and PR-016 assigned; no answers or lab verification.
+- EM-01 assessment remains pending; EM-02 theory 2/16 presented. Next EM-02.3 Electric Flux Density D (Sadiku §4.4).
