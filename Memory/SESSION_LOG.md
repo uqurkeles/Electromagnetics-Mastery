@@ -174,5 +174,10 @@
 - Thin-wire over grounded plane approximate capacitance per unit length 2 pi epsilon/ln(2h/a) for h>>a; distinction from exact uniform-medium cylinder formula using acosh(h/a); qualitative PCB plane geometry, field confinement and electrostatic versus dynamic return currents. Limits for finite, isolated, different dielectric or nonzero-potential conductors. Notebook notes, PR-028 and short knowledge check assigned; answers unverified. No external FEA or physical measurement.
 - EM-01 assessment pending; EM-02 theory 14/16 presented. Next EM-02.15 — Electrostatic Shielding.
 
+## 2026-12-27 — EM-02.15 Electrostatic Shielding taught
+- Sadiku 7th ed. §5.9 pp. 202–203 consulted directly; Ott Ch6 and Paul Ch10 identified from uploaded tables of contents for later EMC shielding. Electrostatic induction and conducting equipotential; charge-free closed cavity E=0 proved from Laplace/uniqueness, grounded versus floating potential distinction. Internal charge case Gauss law gives inner surface -q; initially neutral isolated enclosure outer +q, ideal grounded enclosure with no external sources zero exterior field.
+- Capacitive coupling and grounded guard/shield model, floating shield capacitive divider and ideal grounding distinction; explicit two-node incremental charge conservation, direct residual coupling and loading assumptions. Interactive 5 V step example with 2 pF direct, 20 pF load, shield case 4 pF per coupling and 0.05 pF residual: unshielded 454.5 mV, ideal grounded 10.40 mV, floating 464.9 mV. Illustrative lumped model only, not a universal enclosure shielding result. Shield effectiveness field ratio 20 log10(E_unshielded/E_shielded), limits for conductive/magnetic coupling, openings and high-frequency bonding; no actual EMC ratings or measurements.
+- Notebook summary, PR-029 and knowledge check assigned; answers unverified. EM-01 assessment pending; EM-02 theory 15/16 presented. Next EM-02.16 — Electrostatic Discharge (ESD).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
