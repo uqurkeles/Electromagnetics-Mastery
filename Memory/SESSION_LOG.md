@@ -234,5 +234,11 @@
 4. Two 10 MHz SPI signals, rise times 1 ns and 10 ns; estimate signal bandwidth and explain SI/EMI implications.
 5. Explain likely effects of increasing MOSFET gate resistance on dv/dt, di/dt, EMI, overshoot and switching losses.
 
+## 2026-12-27 — EM-03.2 Biot–Savart's Law taught (canonical format)
+- Sadiku 7th ed. §7.2, pp. 298–308 consulted directly; distinction of empirical magnetostatic law and later derivation via vector potential in §7.8. Differential line-current field dH=I dl × Rhat/(4pi R²), orientation, sine factor, inverse-square contribution of element versus total field, vector superposition, source/observation geometry. Surface and volume current generalization (K, J). Analytical interactive current-element angle.
+- Derived finite centered straight-wire contribution by Cartesian integration, H=I L/(2pi r sqrt(L²+4r²)), infinite limit I/(2pi r); example L=20 mm, r=5 mm, I=5 A yields B≈178.9 microT vs infinite 200 microT. Finite open segment only a contribution from a closed steady-current circuit. 
+- Derived circular loop on-axis field from element direction, transverse cancellation and angular integration, Bz=mu0 N I a²/[2(a²+z²)^(3/2)] for closely coincident turns; at center B=mu0 NI/(2a), far along axis 1/z³. Example a=20 mm, N=10, I=2 A gives 628.3 microT at center, 222.1 microT at z=a. Interactive analytical loop model; finite-solenoid connection and PCB loop geometry, distinction from full-wave EMI. No FEA or measurement performed.
+- Six-question scored interactive test and PR-032 assigned, no learner response verified. EM-03 progress 2/18 taught; EM-02 earlier APPs and written assessment remain independent pending tasks. Next EM-03.3 — Ampère's Law (Sadiku §§7.3–7.4). 
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
