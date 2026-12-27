@@ -5,7 +5,7 @@
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
 - Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.16 (16/16)**. EM-01 and EM-02 theory complete; cumulative assessments, independent exercises and labs unverified.
-- Next: **EM-02 cumulative assessment / EM-03.1 — Magnetic Field Origin**. EM-01 and EM-02 assessments remain pending.
+- Next: **EM-02 cumulative assessment (first diagnostic set assigned; awaiting answers), then EM-03.1 — Magnetic Field Origin**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
