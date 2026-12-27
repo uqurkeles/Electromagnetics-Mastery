@@ -124,5 +124,10 @@
 - Derived fields for infinite line (cylindrical surface), infinite planar sheet (pillbox), uniformly volume-charged sphere interior/exterior. Coax ideal TEM/electrostatic cross-section example with equal opposite conductor charge; electric field concentration near inner conductor. Interactive sphere radius/charge/flux visualization, analytical only. Notebook notes, PR-018 and conceptual checks assigned; no submitted answers or physical/FEA validation.
 - EM-01 assessment remains pending; EM-02 theory 4/16 presented. Next EM-02.5 Electric Potential & Voltage. Continue physical and mathematical derivations for each new formula.
 
+## 2026-12-27 — EM-02.5 Electric Potential & Voltage taught
+- Sadiku 7th ed. §§4.7–4.8 pp. 141–149 consulted directly. Physical voltage as potential energy per unit charge, work and sign derivation V_B-V_A=-integral E·dl, gravity analogy and differences for negative charge, reference potential and voltmeter polarity, battery charge separation by chemistry. Scalar potential of a point charge and superposition, gradient E=-grad V, equipotentials, electrostatic path independence and curl E=0, Faraday time-varying limitation.
+- Parallel plates E=V/d derived from uniform-field line integral; interactive analytical voltage/field/measurement point visualization. Coax radial field integrated to logarithmic voltage, example 10 V, a=1 mm, b=4 mm. Notebook notes, PR-019 and knowledge check assigned; no exercise results, numerical solver or physical measurements verified.
+- EM-01 assessment remains pending; EM-02 theory 5/16 presented. Next EM-02.6 Electric Field Energy.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
