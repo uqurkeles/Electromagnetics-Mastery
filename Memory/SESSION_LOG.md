@@ -149,5 +149,10 @@
 - Linear, homogeneous and isotropic material distinctions; frequency-dependent polarization and complex permittivity/loss tangent preview, dielectric loss derivation from sinusoidal displacement current and equivalent lossy capacitor; hardware links to PCB stack-up, MLCC DC bias, SI and dielectric loss. Notebook summary, PR-023 and conceptual knowledge check assigned, not verified. Analytical visualizations only; no verified simulation or physical test.
 - EM-01 assessment remains pending; EM-02 theory 9/16 presented. Next EM-02.10 — Current Density & Conductivity.
 
+## 2026-12-27 — EM-02.10 Current Density & Conductivity taught
+- Sadiku 7th ed. §§5.3–5.4, 5.8 consulted directly. I=dQ/dt, oriented current-density flux, J=nq v_d from carrier counting; net neutrality versus mobile-carrier density. Copper drift example (1 A, 1 mm², n=8.5e28 m^-3, 0.0734 mm/s) distinguished from electromagnetic propagation speed. Drude steady-state momentum balance and sigma=ne² tau/m, local Ohm law J=sigma E. Resistivity, R=l/(sigma A), V=IR and volumetric Joule heating p=J·E; PCB neck-down series cross-section example and interactive uniform DC copper trace calculator.
+- Continuity equation derived from charge conservation and divergence theorem, steady current and KCL, charge relaxation time epsilon/sigma for homogeneous linear medium with limitations; convection, conduction and displacement current distinctions. Notebook summary, PR-024 and knowledge check assigned; answers not verified. Analytical illustration only, no verified numerical solver run or measurement.
+- EM-01 assessment remains pending; EM-02 theory 10/16 presented. Next EM-02.11 — Boundary Conditions.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
