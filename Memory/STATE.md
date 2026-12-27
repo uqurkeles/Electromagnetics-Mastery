@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.2 (2/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.3 — Electric Flux Density D**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.3 (3/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.4 — Gauss's Law**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -28,6 +28,7 @@
 5. Explain likely effects of increasing MOSFET gate resistance on dv/dt, di/dt, EMI, overshoot and switching losses.
 
 ## Notebook and practical teaching preference
+- Explain where each new formula comes from: physical principle, assumptions, intermediate mathematical steps, and interpretation. Do not present unexplained formulas as results.
 The learner **does not want to hand-copy entire lessons**. Clearly mark: Learn/read, Notebook, Independent practice, Simulation, Laboratory, Critical design note. End each lesson with a compact notebook-ready set of formulas, assumptions, diagrams and key rules (normally ~1–2 pages), then selected independent exercises. Never claim these notes or exercises were actually completed until confirmed.
 
 ## Prioritized applications
@@ -138,3 +139,9 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §§4.2–4.3 pp. 114–124 consulted directly. Test-charge limit, E versus force and sign, point charge vector field, superposition, continuous line/surface/volume charge and density units, source versus observation coordinates and Coulomb integral. Infinite line (1/rho) derivation and isolated infinite sheet (constant field), ideal opposite-charge parallel sheets and finite-geometry limitations.
 - Examples: 5 nC at 20 mm in vacuum (112.4 kV/m); -2 nC test charge (-224.75 microN radial); ideal line and PCB/parallel-plate approximation. Interactive two-point-charge vector field in vacuum (charges at ±30 mm, 2 nC), selectable polarity and probe with exact analytical E components; illustrative visualization, no numerical FEA or measurement. Inline notebook markers, short quiz and PR-016 assigned; no answers or lab verification.
 - EM-01 assessment remains pending; EM-02 theory 2/16 presented. Next EM-02.3 Electric Flux Density D (Sadiku §4.4).
+
+## 2026-12-27 — EM-02.3 Electric Flux Density D taught
+- Sadiku 7th ed. §4.4 pp. 130–132 and preview §§5.5–5.6 pp. 187–191 consulted directly. Derived vacuum D definition motivation from Coulomb field integrated over a sphere; flux units and orientation, point-charge/line/sheet forms, D versus E and J. Explained dielectric polarization and bound/free charge, derived D=epsilon0 E+P using Gauss law preview and rho_bound=-div P, then D=epsilon E for linear isotropic material. Explicitly qualified D's apparent medium independence (fixed free charge/symmetry, not universal).
+- Ideal parallel plates, 100 V, 1 mm gap, 10 cm²: fixed-charge vs fixed-voltage dielectric insertion; interactive analytical comparison, no actual ANSYS simulation or measurements. Notebook markers, PR-017 and knowledge check assigned, not verified.
+- Learner explicitly requested that future formulas be explained from physical principles, with assumptions and intermediate mathematical steps rather than given as memorized results. Keep this as a standing teaching preference.
+- EM-01 cumulative assessment still pending; EM-02 theory 3/16 presented. Next EM-02.4 Gauss's Law (Sadiku §4.5 and symmetric applications).
