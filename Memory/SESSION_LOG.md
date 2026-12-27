@@ -169,5 +169,10 @@
 - Resistance derived from field/current integrals and local Ohm law, uniform path R=l/(sigma A), radial coaxial dielectric leakage R=ln(b/a)/(2 pi sigma L). Conductance-capacitance analogy RC=epsilon/sigma specifically for matching electrode geometry and homogeneous medium, not copper series resistance times arbitrary capacitor. Energy-based capacitance and Joule-loss resistance extraction, multiconductor capacitance matrix preview, lumped approximation limits. Notebook notes, PR-027 and short knowledge check assigned; answers unverified. Analytical calculation only; prior educational FDM verified, no external FEA or physical measurement.
 - EM-01 assessment pending; EM-02 theory 13/16 presented. Next EM-02.14 — Method of Images.
 
+## 2026-12-27 — EM-02.14 Method of Images taught
+- Sadiku 7th ed. §6.6 pp. 266–271 consulted directly. Grounded infinite conducting plane, electrostatic induction and image charge -q at mirrored location; potential cancellation on plane and uniqueness justification; validity only in physical upper half-space. Derived normal field and induced surface charge sigma_s(r)=-qh/[2 pi (r²+h²)^(3/2)], integrated total induced charge -q; attractive force q²/(16 pi epsilon h²) from real/image separation 2h. Example q=1 nC, h=10 mm in air: peak |sigma_s|=1.592 microC/m², force 22.47 microN. Interactive distance-dependent surface-charge profile; analytical only.
+- Thin-wire over grounded plane approximate capacitance per unit length 2 pi epsilon/ln(2h/a) for h>>a; distinction from exact uniform-medium cylinder formula using acosh(h/a); qualitative PCB plane geometry, field confinement and electrostatic versus dynamic return currents. Limits for finite, isolated, different dielectric or nonzero-potential conductors. Notebook notes, PR-028 and short knowledge check assigned; answers unverified. No external FEA or physical measurement.
+- EM-01 assessment pending; EM-02 theory 14/16 presented. Next EM-02.15 — Electrostatic Shielding.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
