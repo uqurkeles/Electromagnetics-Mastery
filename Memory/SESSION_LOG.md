@@ -113,5 +113,11 @@
 - Examples: 5 nC at 20 mm in vacuum (112.4 kV/m); -2 nC test charge (-224.75 microN radial); ideal line and PCB/parallel-plate approximation. Interactive two-point-charge vector field in vacuum (charges at ±30 mm, 2 nC), selectable polarity and probe with exact analytical E components; illustrative visualization, no numerical FEA or measurement. Inline notebook markers, short quiz and PR-016 assigned; no answers or lab verification.
 - EM-01 assessment remains pending; EM-02 theory 2/16 presented. Next EM-02.3 Electric Flux Density D (Sadiku §4.4).
 
+## 2026-12-27 — EM-02.3 Electric Flux Density D taught
+- Sadiku 7th ed. §4.4 pp. 130–132 and preview §§5.5–5.6 pp. 187–191 consulted directly. Derived vacuum D definition motivation from Coulomb field integrated over a sphere; flux units and orientation, point-charge/line/sheet forms, D versus E and J. Explained dielectric polarization and bound/free charge, derived D=epsilon0 E+P using Gauss law preview and rho_bound=-div P, then D=epsilon E for linear isotropic material. Explicitly qualified D's apparent medium independence (fixed free charge/symmetry, not universal).
+- Ideal parallel plates, 100 V, 1 mm gap, 10 cm²: fixed-charge vs fixed-voltage dielectric insertion; interactive analytical comparison, no actual ANSYS simulation or measurements. Notebook markers, PR-017 and knowledge check assigned, not verified.
+- Learner explicitly requested that future formulas be explained from physical principles, with assumptions and intermediate mathematical steps rather than given as memorized results. Keep this as a standing teaching preference.
+- EM-01 cumulative assessment still pending; EM-02 theory 3/16 presented. Next EM-02.4 Gauss's Law (Sadiku §4.5 and symmetric applications).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
