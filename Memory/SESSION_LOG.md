@@ -119,5 +119,10 @@
 - Learner explicitly requested that future formulas be explained from physical principles, with assumptions and intermediate mathematical steps rather than given as memorized results. Keep this as a standing teaching preference.
 - EM-01 cumulative assessment still pending; EM-02 theory 3/16 presented. Next EM-02.4 Gauss's Law (Sadiku §4.5 and symmetric applications).
 
+## 2026-12-27 — EM-02.4 Gauss's Law taught
+- Sadiku 7th ed. §§4.5–4.6 pp. 132–139 consulted directly. Integral Gauss law from Coulomb field on sphere and solid angle, superposition, exterior sources and nonzero field with zero net flux; differential form from divergence theorem. Distinction between universal flux law and symmetry needed to extract fields directly.
+- Derived fields for infinite line (cylindrical surface), infinite planar sheet (pillbox), uniformly volume-charged sphere interior/exterior. Coax ideal TEM/electrostatic cross-section example with equal opposite conductor charge; electric field concentration near inner conductor. Interactive sphere radius/charge/flux visualization, analytical only. Notebook notes, PR-018 and conceptual checks assigned; no submitted answers or physical/FEA validation.
+- EM-01 assessment remains pending; EM-02 theory 4/16 presented. Next EM-02.5 Electric Potential & Voltage. Continue physical and mathematical derivations for each new formula.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
