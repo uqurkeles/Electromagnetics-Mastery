@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.12 (12/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.13 — Capacitance & Resistance**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.13 (13/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.14 — Method of Images**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
@@ -190,3 +190,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §§6.1–6.3 pp. 225–228 consulted directly. Derived div(epsilon grad V)=-rho_f from Gauss law and E=-grad V; homogeneous Poisson/Laplace forms, curvature and field interpretation, variable-permittivity interface distinction, 1D parallel-plate boundary-value solution (0–100 V across 2 mm, E=-50 kV/m), uniform free-volume-charge solution, Dirichlet/Neumann and uniqueness/reference qualification.
 - Derived five-point finite-difference stencil from central second derivatives; 2D educational homogeneous square domain 10 mm × 10 mm, 11×11 nodes, epsilon_r=4, top boundary 100 V except grounded corners, other edges zero, 250 Gauss–Seidel sweeps. Python verification: center 24.9999999996 V for rho=0; 45.6395089750 V for rho=100 microC/m³; maximum unscaled stencil residual 9.0e-11 V and 1.54e-10 V respectively. Interactive equivalent educational FDM heatmap; not an ANSYS/FEM or physical measurement, discretization error and ideal boundary discontinuities remain. Explained conceptual FEM workflow and DC conduction analog.
 - Notebook summary, PR-026 and knowledge check assigned; answers not verified. EM-01 assessment pending; EM-02 theory 12/16 presented. Next EM-02.13 — Capacitance & Resistance.
+
+## 2026-12-27 — EM-02.13 Capacitance & Resistance taught
+- Sadiku 7th ed. §6.5 pp. 249–255 consulted directly. C=Q/V from electric flux integral and potential difference, field extraction workflow, parallel plate derivation C=epsilon A/d, i=C dv/dt, interactive PCB overlap geometry and displacement-current calculator (100 mm², 0.2 mm, eps_r=4, 17.71 pF and 354.2 mA at 20 V/ns). Idealized coupling, not measured EMI. Coaxial and spherical capacitance derived from Gauss law and radial voltage integral; coax per-unit-length example a=0.5 mm, b=1.5 mm, eps_r=2.1, C'=106.34 pF/m. Series dielectric and parallel area capacitance geometry.
+- Resistance derived from field/current integrals and local Ohm law, uniform path R=l/(sigma A), radial coaxial dielectric leakage R=ln(b/a)/(2 pi sigma L). Conductance-capacitance analogy RC=epsilon/sigma specifically for matching electrode geometry and homogeneous medium, not copper series resistance times arbitrary capacitor. Energy-based capacitance and Joule-loss resistance extraction, multiconductor capacitance matrix preview, lumped approximation limits. Notebook notes, PR-027 and short knowledge check assigned; answers unverified. Analytical calculation only; prior educational FDM verified, no external FEA or physical measurement.
+- EM-01 assessment pending; EM-02 theory 13/16 presented. Next EM-02.14 — Method of Images.
