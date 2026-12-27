@@ -4,9 +4,9 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.16 (16/16); EM-03.1 (1/18)**. EM-01/02 theory complete; assessments, independent exercises and labs pending verification.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.16 (16/16); EM-03.1 (1/18)**. EM-02 initial diagnostic evidenced: 8/10 (screenshot); remaining written/practical checks pending. EM-01 cumulative score unverified.
 - Next: **EM-03.2 — Biot–Savart's Law** (Sadiku Ch7 §7.2). User is completing earlier gaps and electrostatic APPs in another chat; preserve verified evidence across chats, do not block theory.
-- Outstanding: independent PR-001–030, knowledge checks, EM-01/02 cumulative assessments, and external FEA/labs (including LAB-005/006) unverified. See OPEN_QUESTIONS.md for compact backlog.
+- Outstanding: independent PR-001–031, lesson knowledge checks and full module mastery, EM-01 cumulative assessment, EM-02 written/application stages, and external FEA/labs unverified. See OPEN_QUESTIONS.md.
 - Educational finite-difference electrostatic example numerically checked (EM-02.12); no verified external FEA/full-wave solver runs or physical measurements.
 
 
@@ -224,3 +224,9 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Microscopic magnetic moments (electron spin and orbital contributions, spin not literal classical rotation), domains and macroscopic permanent magnetization without external conduction current. Previewed H and B (A/m, T), B=mu0(H+M) in SI and B=mu H in linear isotropic media; free-current curl H and divergence B in magnetostatics. Magnetic field lines are illustrative, not material trajectories; B flux has zero net through a closed surface.
 - Long straight wire analytical preview from magnetostatic Ampere integral and cylindrical symmetry, H=I/(2 pi r), B=mu0 I/(2 pi r) in air; 5 A at 5 mm gives 200 microT. Interactive signed current/distance and right-hand circulation calculator, ideal infinite wire only. Opposing send/return currents add fields between wires and partially cancel outside; DC field geometry preview, not a high-frequency return-current or EMI analysis.
 - Notebook notes, five conceptual checks and PR-031 assigned; no answers or new external numerical solver/measurements verified. User explicitly elects to complete EM-01/02 gaps and electrostatic APPs in another chat; keep prior tasks open until that chat supplies actual evidence, do not block EM-03. Next EM-03.2 — Biot–Savart's Law (Sadiku §7.2).
+
+## 2026-12-27 — EM-03.1 revisited in standardized lesson format
+- User explicitly requested consistent lesson header, source, current module progress, lesson goals, numbered physical content, derivation, engineering connection, notebook notes, and interactive multiple-choice quiz with final score and option-specific corrective feedback (as in EM-02 diagnostic). Update TEACHING_PROTOCOL.md to preserve this across chats.
+- Re-presented EM-03.1 (one unique lesson, 1/18, not an extra lesson): stationary/moving charge and reference frame, neutral current-carrying copper, magnetostatic conditions, microscopic magnetic moments/domains, H/B/M, static Maxwell equations; derived infinite-line formula from Ampere's law and symmetry, illustrative variable current/distance and loop-return geometry. No external simulator run or measurement. PR-031 retained; six-question interactive check assigned, no EM-03 response verified.
+- User's supplied EM-02 diagnostic result screenshot explicitly shows 8/10 correct. Q1 (electric dipole midpoint: V=0, E nonzero) incorrect, Q2 and Q3 correct; second incorrect item not visible, so do not guess it. First diagnostic stage now evidenced; written derivations, engineering stage, and electrostatic APPs remain pending. No EM-01 score verified.
+- Next theory EM-03.2 — Biot–Savart's Law; user completing previous gaps/apps in a separate chat. Keep the approved numbering and do not restart the module automatically.
