@@ -154,5 +154,10 @@
 - Continuity equation derived from charge conservation and divergence theorem, steady current and KCL, charge relaxation time epsilon/sigma for homogeneous linear medium with limitations; convection, conduction and displacement current distinctions. Notebook summary, PR-024 and knowledge check assigned; answers not verified. Analytical illustration only, no verified numerical solver run or measurement.
 - EM-01 assessment remains pending; EM-02 theory 10/16 presented. Next EM-02.11 — Boundary Conditions.
 
+## 2026-12-27 — EM-02.11 Boundary Conditions taught
+- Sadiku 7th ed. §5.9 pp. 198–204 consulted directly. Normal/tangential vector decomposition, electrostatic E_t continuity via infinitesimal Stokes loop, jump n·(D2-D1)=sigma_free via Gaussian pillbox with n from medium 1 to 2; bound versus free charge, ordinary potential continuity. For linear isotropic dielectrics with no free interface charge, epsilon1 E1n=epsilon2 E2n, tan(theta2)/tan(theta1)=epsilon2/epsilon1 (angles measured from normal); interactive quantitative field-vector comparison.
+- Electrostatic conductor–dielectric conditions E_inside=0, V constant, E_t=0, D_n=free surface charge, distinction from finite-conductivity DC; steady-state normal J continuity and clarification div J=0 does not mean J=0. Two-layer series dielectric example (100 V, 0.8 mm FR-4 eps_r=4, 0.2 mm air) derived D and voltage sharing; illustrative field values E_FR4=62.5 kV/m, E_air=250 kV/m, 50 V across each. No insulation safety rating implied. Notebook summary, PR-025 and short knowledge check assigned, unverified. Analytical illustrations only, no FEA or measurement.
+- EM-01 assessment pending; EM-02 theory 11/16 presented. Next EM-02.12 — Poisson & Laplace Equations.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
