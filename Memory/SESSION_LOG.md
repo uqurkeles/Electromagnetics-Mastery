@@ -184,5 +184,9 @@
 - Component HBM/CDM vs equipment-level IEC 61000-4-2 scope preview (no edition or test levels specified), breakdown, device damage/upset, TVS conceptual clamp, parasitic L di/dt example 5 nH × 2 A/ns = 10 V; connector-to-protection return-path geometry and shielding. No homemade/high-voltage experiment proposed. PR-030 and conceptual check assigned, answers unverified.
 - EM-01 14/14 and EM-02 16/16 theory lessons presented; neither module has verified cumulative mastery assessment or completed lab requirements. Educational FDM verified in EM-02.12 only; no external FEA/physical measurements. Suggested EM-02 cumulative assessment and analytical/practical consolidation; next theory EM-03.1 Magnetic Field Origin (Sadiku Ch7), per approved curriculum.
 
+## 2026-12-27 — EM-02 cumulative diagnostic initiated
+- Assigned first 10-question diagnostic covering Coulomb superposition, E/D and Gauss law, potential, electrostatic energy, conductors, polarization and dielectric interfaces, continuity, Poisson/Laplace, PCB capacitance and ESD/shielding concepts. Follow-up written derivation and engineering reasoning will be based on results.
+- Awaiting learner answers; no score or mastery claimed. EM-03.1 remains next theory lesson.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
