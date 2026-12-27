@@ -14,7 +14,7 @@ Learn electromagnetic field theory from Sadiku **in full conceptual scope**, the
 
 ### EM-02 — Electrostatics & Electric Fields
 **Sadiku chapters 4–6.** 2.1 charge/Coulomb; 2.2 electric field E; 2.3 flux density D; 2.4 Gauss law; 2.5 potential/voltage; 2.6 field energy; 2.7 conductors/insulators; 2.8 polarization; 2.9 permittivity/dielectric strength; 2.10 current density/conductivity; 2.11 electric boundary conditions; 2.12 Poisson/Laplace; 2.13 capacitance/resistance; 2.14 images; 2.15 electrostatic shielding; 2.16 ESD fundamentals.
-**Labs:** PCB trace capacitance, electric-field concentration, dielectric comparison, shielding with FEMM/Maxwell/Q3D.
+**Labs:** PCB trace capacitance, electric-field concentration, dielectric comparison, shielding; use Maxwell Electrostatic/Q3D by default (EM-02-APP-01 and EM-02-APP-02 in EXPERIMENTS.md). FEMM is not required.
 
 ### EM-03 — Magnetostatics & Magnetic Materials
 **Sadiku chapters 7–8.** 3.1 magnetic field origin; 3.2 Biot–Savart; 3.3 Ampère; 3.4 H; 3.5 B/flux; 3.6 permeability; 3.7 magnetic scalar/vector potential; 3.8 Lorentz force; 3.9 torque; 3.10 dipoles; 3.11 ferromagnetics; 3.12 B-H/hysteresis/saturation; 3.13 boundary conditions; 3.14 magnetic circuits; 3.15 self/mutual inductance; 3.16 energy/co-energy; 3.17 air gap/leakage; 3.18 Maxwell stress tensor.
@@ -115,7 +115,9 @@ Six project umbrellas (proposed, not completed):
 17. Motor drive multiphysics.
 18. Design a small generator.
 
-## Schedule (planning estimate; not completion history)
+## Schedule (original planning estimate; not completion history or mandatory deadline)
+
+Retain this initial estimate for context, not as the learner's current pace. Update active-module estimates in STATE using observed focused time. Mastery, derivations, practice and physical verification can take longer.
 
 - **7-day theoretical overview**: day 1 Sadiku 1–3, day 2 4–6, day 3 7–8, day 4 9, day 5 10, day 6 11–13, day 7 14. The overview is **not mastery of all derivations/problems**.
 - **8-week application phase**: W1 EM-06 (~12 h), W2 EM-07 (~16 h), W3 EM-08 (~12 h), W4 EM-09 (~16 h), W5 EM-10–11 (~16 h), W6 EM-12 (~16 h), W7 EM-13 (~12 h), W8 EM-14–15 (~16 h).
@@ -124,4 +126,4 @@ Six project umbrellas (proposed, not completed):
 
 ## Completion evidence
 
-Mark a lesson **completed** only when taught/reviewed with a dated record. Separately track solved exercises, simulation artifacts, measured data, source version, assumptions and unresolved issues. Never equate a course plan with delivered simulation, physical test or compliance qualification.
+Mark a lesson **presented** only when taught/reviewed with a dated record (unique IDs; revisits do not inflate progress). Record mastery separately. Separately track solved exercises, simulation artifacts, measured data, source version, assumptions and unresolved issues. Never equate a course plan with delivered simulation, physical test or compliance qualification.

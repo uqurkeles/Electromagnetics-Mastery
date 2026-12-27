@@ -1,25 +1,24 @@
 # Conversation Handoff Context
 
-This GitHub repository is the **source of truth for portable learning continuity** in Electromagnetics Mastery. It does not replace checking the current conversation or evidence of completed work.
+This repository is the durable course record. Treat the latest user message and verified evidence as inputs when reconciling it, not as a reason to ignore existing standards.
 
-## EM LOAD — continue from any chat
-1. Read `README.md`, `CURRICULUM.md`, `TEACHING_PROTOCOL.md`, `REFERENCES.md`, `Memory/STATE.md`, `Memory/OPEN_QUESTIONS.md`, `Memory/DECISIONS.md`, and the latest entries of `Memory/SESSION_LOG.md` using the GitHub connector.
-2. Use the fixed **EM-01…EM-16** curriculum numbering, exact next lesson in `STATE.md` and the established Turkish pedagogy.
-3. Distinguish lessons **presented** from notebook practice, independently solved questions, real simulations, actual measurements and demonstrated mastery.
-4. End each lesson with explicitly flagged **Notebook / Practice / Simulation / Laboratory / Critical design** sections. Do not expect the learner to hand-copy all prose.
-5. Continue at the exact next section. Do not restart or renumber unless the learner requests it.
+## Automatic EM LOAD — every lesson, including "devam"
+1. Fetch current `Memory/STATE.md` first; its explicit Next line is the sole live pointer. Historical next lines in `SESSION_LOG.md` are dated history, never instructions to restart.
+2. Read `CURRICULUM.md`, `TEACHING_PROTOCOL.md`, latest `SESSION_LOG.md`, `OPEN_QUESTIONS.md`, `DECISIONS.md` and `REFERENCES.md` as relevant; consult `EXPERIMENTS.md` and `PROJECTS.md` when doing applications. At a new chat read README as well.
+3. Compare latest user message, assessment results and separate-chat progress. Maintain approved numbering; no silent change of presentation order. Apply the canonical eight-part lesson standard exactly. No repeated request for permission to open the next lesson.
+4. Teach/review only the requested or live next lesson; unique lessons count once. Keep practical/assessment tasks separate, preserve current user-selected parallel workflow.
 
-## EM SAVE — preserve real progress
-At a meaningful lesson checkpoint, update `Memory/STATE.md` and append a dated entry to `Memory/SESSION_LOG.md`. Record exercise answers/result status, links to actual artifacts, open questions and decisions only when supported by work in the conversation. Record the commit SHA. Avoid unneeded per-lesson files.
+## Automatic EM SAVE — every lesson
+Fetch fresh file versions before updates to avoid overwriting another chat. Update compact STATE with latest unique lesson, verified assessment/practice status and exact next lesson; append dated evidence to SESSION_LOG. Update OPEN_QUESTIONS/EXPERIMENTS/DECISIONS only when their state changes. Do not duplicate historical entries in STATE. Record commit/result, report failed save honestly. No need for user to issue EM SAVE manually.
 
 ## EM STATUS
-Read state and curriculum; report lessons actually taught, mastery checks verified, pending tasks, unresolved questions and exact next lesson. Planning is not completion.
+Report live theory progress, exact next lesson, separately evidenced checks, apps and unverified gaps. Distinguish taught, attempted, scored, externally simulated, physically measured and demonstrated mastery.
 
 ## EM SYNC
-Compare curriculum, state, session log and decisions. Correct inconsistencies using evidence; never invent analyses, actual test results, certification or progress. Preserve prior source content. Avoid redundant edits.
+Enumerate repo contents, inspect files and available conversation evidence, reconcile discrepancies while preserving IDs and historical records. Do not infer unavailable prior messages or results; mark uncertainty. Make current-state vs history distinction explicit.
 
 ## Repository scope
-The GitHub repository contains independently written learning notes, reference indexes, simulation code and **user-approved shareable** project artifacts, never copyrighted books or confidential schematics. Existing project repositories may be linked rather than copied.
+Independently authored learning notes, reference indexes, simulation code and approved shareable artifacts only. No copyrighted textbooks, confidential data or fabricated results.
 
 ## New chat prompt
-`EM LOAD — https://github.com/uqurkeles/Electromagnetics-Mastery . Read the repository's curriculum, teaching protocol and Memory state/session log via GitHub. Continue from the exact next lesson, preserving Turkish physical explanation, mathematical derivations, notebook/practice flags, and verification distinctions. Do not restart.`
+`EM LOAD — https://github.com/uqurkeles/Electromagnetics-Mastery . Read current STATE, CURRICULUM, TEACHING_PROTOCOL, latest SESSION_LOG, OPEN_QUESTIONS, DECISIONS and relevant references; continue at exact live next code using fixed lesson format. Save each lesson automatically. Do not restart.`

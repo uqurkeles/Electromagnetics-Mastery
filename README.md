@@ -9,9 +9,9 @@ This is a structured **learning and experiment repository**, not a claim that th
 | File | Purpose |
 | --- | --- |
 | [CURRICULUM.md](CURRICULUM.md) | Agreed 16-module syllabus, exact EM-01…EM-16 codes, experiments and six capstone umbrellas |
-| [TEACHING_PROTOCOL.md](TEACHING_PROTOCOL.md) | Physical explanations, derivations, numerical examples, simulation and measurement workflow |
+| [TEACHING_PROTOCOL.md](TEACHING_PROTOCOL.md) | Canonical eight-part lesson presentation and per-lesson save rule |
 | [REFERENCES.md](REFERENCES.md) | Textbooks, standards, vendor references and simulation tool map |
-| [EXPERIMENTS.md](EXPERIMENTS.md) | 18 planned experiments with measurement and deliverable expectations |
+| [EXPERIMENTS.md](EXPERIMENTS.md) | 18 main experiments and EM-02-APP-01/02 local practical checkpoints |
 | [PROJECTS.md](PROJECTS.md) | Six integrated project plans and cross-links to existing hardware |
 | [Memory/STATE.md](Memory/STATE.md) | Verified current position and next lesson |
 | [Memory/CONTEXT.md](Memory/CONTEXT.md) | Commands EM LOAD / EM SAVE / EM STATUS / EM SYNC |
@@ -35,7 +35,7 @@ An experiment should record the physical problem, the analytical model, geometry
 
 ## Getting started
 
-Read `Memory/STATE.md` and the latest `Memory/SESSION_LOG.md` for the current continuation point. Do not restart from EM-01.1 unless requested. Confirm sources and log actual teaching and independently verified progress separately.
+Read `Memory/STATE.md` for the sole live continuation point, `CURRICULUM.md` for approved numbering, `TEACHING_PROTOCOL.md` for the fixed presentation order, and the latest `Memory/SESSION_LOG.md` for dated evidence. Follow automatic EM LOAD/SAVE in `Memory/CONTEXT.md` before/after every lesson, including “devam”. Historical next lines do not override current STATE. Do not restart unless requested. Log teaching, scored assessments, independently solved problems and actual simulations/measurements separately.
 
 ## Source and IP policy
 

@@ -34,7 +34,11 @@
 - Standards are frequently paywalled or revised; this list is **not** an assertion that their text is available, applicable or current.
 
 ## Tools
-ANSYS Maxwell, HFSS / 3D Layout, SIwave, Q3D Extractor, Circuit, Icepak; optional EMC Plus/CST; Altium; LTspice; FEMM; MATLAB/Simulink; Python/PyAEDT; openEMS; scikit-rf. Select solvers by assumptions, frequency, geometry, licenses and error budget.
+ANSYS Maxwell, HFSS / 3D Layout, SIwave, Q3D Extractor, Circuit, Icepak; optional EMC Plus/CST; Altium; LTspice; Python/PyAEDT; openEMS; scikit-rf. FEMM and MATLAB/Simulink are optional historical tools, not required in the learner's current EM/Magnetics workflow. Select solvers by assumptions, frequency, geometry, licenses and error budget.
+
+## Source availability checked 2026-12-27
+
+The 11 project PDFs correspond to Sadiku, Pozar, Bogatin SPI, Johnson/Graham high-speed design and propagation (two books), Smith/Bogatin PDN, Paul Inductance, Paul EMC, Ott EMC, Williams EMC and André/Wyatt troubleshooting. Presence checked in the private project; edition checks made on available title/metadata for relevant works. Further application sources listed above are optional references, not claims of local PDF access. No PDF copied here. Check section/page and standard applicability at the lesson that uses it.
 
 ## Working method
 For each lesson maintain a reference map (book/edition/chapter/section; tool document; standard/edition); distinguish source-derived results, calculations, simulated observations and unverified assumptions. Source PDFs remain in private learning context and are **not uploaded to public GitHub**.

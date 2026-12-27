@@ -208,5 +208,31 @@
 - User's supplied EM-02 diagnostic result screenshot explicitly shows 8/10 correct. Q1 (electric dipole midpoint: V=0, E nonzero) incorrect, Q2 and Q3 correct; second incorrect item not visible, so do not guess it. First diagnostic stage now evidenced; written derivations, engineering stage, and electrostatic APPs remain pending. No EM-01 score verified.
 - Next theory EM-03.2 — Biot–Savart's Law; user completing previous gaps/apps in a separate chat. Keep the approved numbering and do not restart the module automatically.
 
+## 2026-12-27 — Full repository consistency audit (EM SYNC)
+- Enumerated and read all 11 Markdown files on main at pre-audit snapshot de9ab15e33f634efce481c3e88a29f9003f8c323; tree complete. Compared available conversation history, recovered past conversation excerpts, source PDF title/metadata and prior records. Full verbatim prior chat transcript was not available; no claim of reading unavailable messages.
+- Found identical dated history duplicated in STATE and SESSION_LOG, producing outdated embedded continuation pointers. All common dated headings matched byte-for-byte after trimming. Consolidated the historical records in SESSION_LOG, retained the unique historical EM-01.1 coverage and exact PR-001 assignment below; current STATE is concise, with one live next lesson. Earlier versions remain in Git history.
+- Recovered EM-01.2 and .3 supporting evidence from Dec 19 and 21 prior lesson messages: 1.2 Sadiku §§1.2–1.4 (pp. 4–6), scalar/vector fields, units and Cartesian magnitude/components, time dependence, field magnitude/component plots, E=-grad V and I=integral J·dA preliminary applications. PR-002 assigned (E magnitude/unit vector, H at two points, PCB current density, time-varying E; six-question check; LAB-001 not run). 1.3 Sadiku §§1.4–1.6, §1.8 introductory link (pp. 5–10 plus component preview), unit vectors/normalization, vector operations/decomposition, position/distance, superposition, source/observation displacement and Coulomb/return-path applications. PR-003 assigned (vector operations, P/Q displacement, closed path, field superposition, Coulomb example; KC-003; LAB-002 not run). Exact full numerical questions and learner submissions not recovered; assistant-solved examples do not prove independent mastery.
+- EM-01 14/14, EM-02 16/16 plus supplement, EM-03.1 1/18 remains correct; EM-02 diagnostic 8/10 screenshot remains the only evidenced cumulative score; earlier/other unsubmitted checks not verified. Other chat request was to finish electrostatic gaps together and focus on only APP-01/02; no model outputs or measurement evidence retrieved. Formalized local APP IDs without changing EX-01…EX-18 or PRJ-01…06. Earlier 7-day/244 h estimate is historical, not a mandatory deadline.
+- Unified fixed presentation order in TEACHING_PROTOCOL, made EM LOAD/SAVE automatic at every lesson boundary, recorded precedence and parallel-chat evidence merging (preserve other edits). Preferred Maxwell/Q3D/LTspice/other relevant tools, no mandatory FEMM/MATLAB; deferred specialist applications do not silently change module scope. All 11 referenced project PDFs accounted for as available locally; supplementary resources optional, exact standard revisions still need verification when applied.
+- No new lesson, assessment result, solver run or physical measurement produced by the audit itself. Next EM-03.2.
+ 
+### Preserved unique historical content from prior STATE
+#### Actual EM-01.1 coverage
+- Field definition; scalar vs vector fields; charge and current origins of EM fields.
+- E, D, B, H, J; linear isotropic constitutive relationships; Lorentz force.
+- Poynting vector and energy flow intuition.
+- Lumped vs distributed models and RLCG per unit length.
+- Wavelength, propagation delay, effective permittivity, rise time and signal bandwidth.
+- Electrostatic, magnetostatic, quasi-static and full-wave solver selection.
+- 125 W buck first-order estimates using `V_L=L di/dt` and `i_C=C dv/dt`.
+- Brief preview of Maxwell equations without detailed vector-calculus derivation.
+
+#### Exercise PR-001 — assigned, not yet marked solved
+1. 8 nH PCB-loop inductance, current rises 0→12 A in 4 ns; calculate induced voltage and repeat at 2 nH.
+2. 400 V switch node, 20 ns transition, 15 pF chassis coupling; calculate displacement/capacitive current.
+3. 15 cm PCB line with effective relative permittivity 3.5; compute wavelength, electrical length and delay at 100 MHz and 1 GHz.
+4. Two 10 MHz SPI signals, rise times 1 ns and 10 ns; estimate signal bandwidth and explain SI/EMI implications.
+5. Explain likely effects of increasing MOSFET gate resistance on dv/dt, di/dt, EMI, overshoot and switching losses.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.

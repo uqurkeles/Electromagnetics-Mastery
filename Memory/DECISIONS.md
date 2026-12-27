@@ -24,3 +24,10 @@
 - Preserve the agreed lesson IDs and all historical log entries. Supplement identified conceptual gaps without falsely claiming mastery or adding duplicate lesson numbers.
 - Consolidate remaining practical/assessment work; progress to EM-03 rather than reassigning all prior exercises. Verify external MAG-05 artifacts before crediting their results here.
 - Teach EM-03 in six coherent blocks; reuse previous N87, generator and PCB contexts, focus on field theory and derivations instead of repeating magnetic-component design lessons. Estimated times are provisional and based on active focused study only.
+
+## 2026-12-27 — Canonical workflow and repo consistency
+- The fixed visible sequence in TEACHING_PROTOCOL is mandatory every lesson; automatic EM LOAD and EM SAVE even for "devam". User need not repeat the agreed teaching format.
+- STATE is the only live continuation point; SESSION_LOG stores historical detail. Preserve history, never duplicate dated records into STATE. Merge separate-chat evidence against fresh file versions.
+- User chose to finish earlier gaps in a separate chat, focusing on EM-02-APP-01 and EM-02-APP-02. These are local IDs, not additions to 18 EX items/six project umbrellas. No extra electrostatic apps required before continuing theory; no completion without evidence.
+- Preserve source scope and approved 16 modules. Use Maxwell/Q3D, LTspice and other relevant preferred tools; no required FEMM/MATLAB. Direct code-based visuals rather than external images unless requested.
+- Original 7-day/244 h schedule is an illustrative historical estimate, not a deadline. Adapt to actual study pace and prior knowledge. No unverified mastery claims.

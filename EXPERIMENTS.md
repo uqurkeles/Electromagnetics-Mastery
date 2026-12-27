@@ -21,7 +21,18 @@ These are *ideas approved for inclusion in the curriculum*, not executed tests. 
 | EX-15 | Build FDTD solver | Yee grid, boundaries, stability, verification | Python |
 | EX-16 | Physical PCB Debug Lab card | Intentional SI/PI/grounding faults vs corrected layouts | Altium, scope/VNA |
 | EX-17 | Motor drive multiphysics | Inverter, cable, machine, thermal, emissions | Maxwell, HFSS, Simulink |
-| EX-18 | Small generator | Machine geometry, flux, emf, losses | FEMM, Maxwell |
+| EX-18 | Small generator | Machine geometry, flux, emf, losses | Maxwell (FEMM optional only if requested) |
+
+## Foundation applications — local module IDs (not additional EX items)
+
+User chose to work through earlier electrostatics gaps and **only these two immediate practical applications** in a parallel chat. Preserve the 18 main experiments above; these are module-level checkpoints, not a new curriculum or extra numbered EX projects.
+
+| Local ID | Scope | Evidence/status |
+| --- | --- | --- |
+| EM-02-APP-01 | Maxwell Electrostatic / Q3D: plate + trace/ground capacitance and field, gap and dielectric sweeps, edge/fringing, charge- and energy-based C extraction, mesh convergence, analytical comparison | Planned; no verified solver output yet |
+| EM-02-APP-02 | Maxwell Electrostatic: grounded vs floating conductor/guard or shield; induction, surface charge and field/capacitive coupling, boundary and mesh comparison | Planned; no verified solver output yet |
+
+Use an identical controlled geometry and documented excitations, materials/boundaries, solver configuration, convergence and actual result table for each comparison. Do not infer physical EMI or compliance from electrostatic models. If another chat completes a checkpoint, bring actual artifacts/results and update live state. Do not require additional electrostatic applications before EM-03 theory.
 
 ## Evidence rule
 Do not claim pass/fail, EMI limit margin, temperature, bandwidth, S-parameters, material properties or results without computed or measured values. Include frequencies and test standards only when grounded in the test plan.
