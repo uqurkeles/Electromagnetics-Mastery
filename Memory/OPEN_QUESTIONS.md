@@ -7,7 +7,7 @@
 - Pending electrostatic practical checkpoint A: Maxwell/Q3D plate/trace capacitance, electric-field distribution/fringing, dielectric and gap sweeps, field/energy-derived C and mesh convergence.
 - Pending electrostatic practical checkpoint B: one induction/shielding model comparing grounded and floating conductor boundary conditions. No actual numerical FEA/physical results yet. EM-02.12 educational FDM is recorded separately.
 - Advanced multi-boundary image cases and general Fourier boundary-value practice optional; graphene and RF MEMS deferred. Full PCB microstrip extraction EM-04/06.
-- Next theory: EM-03.1; keep prior diagnostics open while advancing. Use Maxwell / LTspice and related tools as appropriate; no FEMM/MATLAB required.
+- EM-03: EM-03.1 presented; PR-031 and conceptual checks unverified. Next theory EM-03.2. User plans to finish EM-01/02 gaps and electrostatic APPs in a separate chat; wait for supporting evidence before marking any completed. Use Maxwell / LTspice as appropriate; no FEMM/MATLAB required.
 
 ## Current practical dependencies
 - Confirm what simulation licenses are available (HFSS, SIwave, Q3D, Maxwell, Icepak, EMC Plus) before planning large jobs.
