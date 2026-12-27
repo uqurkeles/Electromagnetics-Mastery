@@ -56,3 +56,15 @@ Next:
 - Exercises progress from L1 fundamentals through L2 application and L3 engineering judgment; reserve L4 challenges mainly for module reviews. Do not reveal solutions before the learner attempts them unless requested.
 - Use short retrieval checks from earlier lessons and cumulative module reviews. A suggested 80% quiz score is a diagnostic, not proof of mastery; independent problem solving and relevant practical evidence also matter. Revisit misconceptions rather than automatically restarting entire lessons.
 - Clearly label read/learn, notebook, practice, simulation, laboratory and critical design notes. Do not require transcription of the entire lesson or force irrelevant simulations or standards.
+
+## Fixed presentation sequence (learner request, 2026-12-27)
+Use this same visible order for EVERY standard theory lesson in Turkish:
+1. **EM-XX.Y — English title / Turkish meaning**, source edition, exact chapter/section/pages when verified; module progress card (unique lessons presented/total, block and previous module position). Do not label mastery merely from presentation.
+2. **Ders hedefleri:** short list of the knowledge/skill that will be gained.
+3. **Numbered lesson content:** simple physical question first, then mechanism, diagrams/interactive examples, mathematical derivations with units, assumptions, and limits. Treat physical laws as laws; do not invent derivations from unrelated definitions.
+4. **Engineering application:** one relevant real PCB/converter/machine example; differentiate analytic visualizations and planned laboratory work from actual solver results.
+5. **DEFTERİNE GEÇİR:** concise key formulas and their meanings, not full lesson transcription.
+6. **Ders sonu testi:** normally 5–8 NEW multiple-choice questions, using the interactive scored quiz with hidden answers until submission, individual corrective explanations, final score and retry when available. Use plausible distractors, vary concepts and calculations; do not substitute bare open-question lists. If interactive quiz is genuinely unavailable, clearly disclose fallback and ask for answers before scoring.
+7. **Bağımsız alıştırma (PR-ID):** selected calculation/interpretation problems without pre-revealed solutions.
+8. **GitHub / sıradaki ders:** save STATE and SESSION_LOG each time, state exact next code. Revisiting a lesson does not advance unique lesson count. Record user-supplied score screenshots and only visible item evidence.
+No unnecessary external images or ImageGen; use direct code-based teaching visuals. Keep prior pending work separate when learner completes it in another chat.
