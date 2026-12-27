@@ -35,7 +35,7 @@ An experiment should record the physical problem, the analytical model, geometry
 
 ## Getting started
 
-Read `Memory/STATE.md`: first proposed formal lesson is **EM-01.1**. Confirm source chapters, teach the material and log actual completion only after the lesson.
+Read `Memory/STATE.md` and the latest `Memory/SESSION_LOG.md` for the current continuation point. Do not restart from EM-01.1 unless requested. Confirm sources and log actual teaching and independently verified progress separately.
 
 ## Source and IP policy
 
