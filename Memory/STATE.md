@@ -4,8 +4,8 @@
 - Course: **Electromagnetics Mastery**
 - Curriculum: **v1.0, EM-01…EM-16**. Course map in `CURRICULUM.md`.
 - Primary theory textbook: **Sadiku, Elements of Electromagnetics, 7th ed.**
-- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.9 (9/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
-- Next: **EM-02.10 — Current Density & Conductivity**. EM-01 assessment remains pending.
+- Lessons presented: **EM-01.1–EM-01.14 (14/14); EM-02.1–EM-02.10 (10/16)**. EM-01 theory complete; cumulative assessment and labs unverified. EM-02 started at learner's request.
+- Next: **EM-02.11 — Boundary Conditions**. EM-01 assessment remains pending.
 - Outstanding: independent exercises and knowledge checks through EM-01.14; LAB-005 and LAB-006 not executed.
 - No verified numerical EM simulations or physical measurements for this course.
 
@@ -175,3 +175,8 @@ PCB stack-up, return current/split planes, vias and transitions; SI/PI; 125 W bu
 - Sadiku 7th ed. §§5.6–5.7, pp. 190–192 consulted directly. Absolute/relative permittivity and susceptibility, D=epsilon E for linear isotropic dielectrics, fixed-charge versus fixed-voltage dielectric insertion derived from Gauss law and voltage; ideal parallel-plate interactive comparison. Dielectric breakdown physical mechanisms and E_bd versus V_bd=E_bd d under uniform-field approximation; nonuniform fields, defects, humidity, temperature, time dependence. Typical illustrative dielectric constants; no real insulation rating or safety clearance derived.
 - Linear, homogeneous and isotropic material distinctions; frequency-dependent polarization and complex permittivity/loss tangent preview, dielectric loss derivation from sinusoidal displacement current and equivalent lossy capacitor; hardware links to PCB stack-up, MLCC DC bias, SI and dielectric loss. Notebook summary, PR-023 and conceptual knowledge check assigned, not verified. Analytical visualizations only; no verified simulation or physical test.
 - EM-01 assessment remains pending; EM-02 theory 9/16 presented. Next EM-02.10 — Current Density & Conductivity.
+
+## 2026-12-27 — EM-02.10 Current Density & Conductivity taught
+- Sadiku 7th ed. §§5.3–5.4, 5.8 consulted directly. I=dQ/dt, oriented current-density flux, J=nq v_d from carrier counting; net neutrality versus mobile-carrier density. Copper drift example (1 A, 1 mm², n=8.5e28 m^-3, 0.0734 mm/s) distinguished from electromagnetic propagation speed. Drude steady-state momentum balance and sigma=ne² tau/m, local Ohm law J=sigma E. Resistivity, R=l/(sigma A), V=IR and volumetric Joule heating p=J·E; PCB neck-down series cross-section example and interactive uniform DC copper trace calculator.
+- Continuity equation derived from charge conservation and divergence theorem, steady current and KCL, charge relaxation time epsilon/sigma for homogeneous linear medium with limitations; convection, conduction and displacement current distinctions. Notebook summary, PR-024 and knowledge check assigned; answers not verified. Analytical illustration only, no verified numerical solver run or measurement.
+- EM-01 assessment remains pending; EM-02 theory 10/16 presented. Next EM-02.11 — Boundary Conditions.
