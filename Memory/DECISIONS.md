@@ -19,3 +19,8 @@
 - **EM-01.1 was presented** in ChatGPT, but notebook transcription, PR-001 solutions and assessment success have **not** been verified.
 - In every lesson clearly distinguish **read/learn**, **copy into notebook**, **practice**, **simulation**, **laboratory**, and **critical design guidance**.
 - Record every real progress change with an evidence-backed state update, not an assumption.
+
+## 2026-12-27 — EM-01/02 closeout and EM-03 pacing
+- Preserve the agreed lesson IDs and all historical log entries. Supplement identified conceptual gaps without falsely claiming mastery or adding duplicate lesson numbers.
+- Consolidate remaining practical/assessment work; progress to EM-03 rather than reassigning all prior exercises. Verify external MAG-05 artifacts before crediting their results here.
+- Teach EM-03 in six coherent blocks; reuse previous N87, generator and PCB contexts, focus on field theory and derivations instead of repeating magnetic-component design lessons. Estimated times are provisional and based on active focused study only.
