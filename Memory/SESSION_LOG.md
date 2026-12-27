@@ -139,5 +139,10 @@
 - Interactive schematic electrostatic induction and analytical PCB trace DC resistance/field/loss calculator; no real FEA, temperature rise prediction or measurements. Notebook notes, PR-021 and knowledge check assigned; answers not verified.
 - EM-01 assessment remains pending; EM-02 theory 7/16 presented. Next EM-02.8 Polarization.
 
+## 2026-12-27 — EM-02.8 Polarization taught
+- Sadiku 7th ed. §5.5 pp. 187–190 consulted directly. Microscopic charge displacement, dipole moment p=q d (negative-to-positive), linear restoring-force illustration p=alpha E_local, macroscopic P as dipole moment density, electronic/ionic/orientational/interfacial polarization. Bound surface and volume charge derived using dipole counting, projection, charge conservation and differential/divergence arguments; sigma_b=P·n, rho_b=-div P, total bound charge conservation.
+- Derived D=epsilon0 E+P from Gauss law with free and bound charge, linear isotropic susceptibility P=epsilon0 chi_e E and epsilon_r=1+chi_e; fixed-voltage parallel-plate FR-4 idealization example (100 V, 1 mm, epsilon_r=4). Interactive illustrative atom, surface-normal and one-dimensional P-gradient diagrams, not numerical FEA or measurement. Notebook notes, PR-022 and short knowledge check assigned; answers not verified.
+- EM-01 assessment remains pending; EM-02 theory 8/16 presented. Next EM-02.9 — Permittivity & Dielectric Strength.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
