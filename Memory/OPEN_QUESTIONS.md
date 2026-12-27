@@ -2,12 +2,12 @@
 
 ## Current teaching/learning tasks
 - EM-01: all 14 lessons presented; 20-question cumulative assessment assigned, no responses; written stage pending. LAB-005/006 not executed.
-- EM-02: all 16 lessons presented plus closure supplement (dipole field, analytical 2D Laplace example, microstrip fringing, high-k/piezo/supercapacitor overview). First 10-question diagnostic assigned; no submitted result; written derivation and engineering stage pending.
+- EM-02: all 16 lessons presented plus closure supplement (dipole field, analytical 2D Laplace example, microstrip fringing, high-k/piezo/supercapacitor overview). First 10-question diagnostic score evidenced by screenshot: 8/10. Q1 incorrect (dipole midpoint E nonzero, V=0); Q2/Q3 correct; other incorrect item not visible. Written derivation and engineering stage pending.
 - PR-001–030 and lesson knowledge checks/notebook transcription unverified. Prioritize correction based on diagnostic gaps rather than repeating all lessons.
 - Pending electrostatic practical checkpoint A: Maxwell/Q3D plate/trace capacitance, electric-field distribution/fringing, dielectric and gap sweeps, field/energy-derived C and mesh convergence.
 - Pending electrostatic practical checkpoint B: one induction/shielding model comparing grounded and floating conductor boundary conditions. No actual numerical FEA/physical results yet. EM-02.12 educational FDM is recorded separately.
 - Advanced multi-boundary image cases and general Fourier boundary-value practice optional; graphene and RF MEMS deferred. Full PCB microstrip extraction EM-04/06.
-- EM-03: EM-03.1 presented; PR-031 and conceptual checks unverified. Next theory EM-03.2. User plans to finish EM-01/02 gaps and electrostatic APPs in a separate chat; wait for supporting evidence before marking any completed. Use Maxwell / LTspice as appropriate; no FEMM/MATLAB required.
+- EM-03: EM-03.1 presented and revisited in fixed format; PR-031 and six-question interactive check unverified. Next theory EM-03.2. User plans to finish EM-01/02 gaps and electrostatic APPs in a separate chat; wait for supporting evidence before marking any completed. Use Maxwell / LTspice as appropriate; no FEMM/MATLAB required.
 
 ## Current practical dependencies
 - Confirm what simulation licenses are available (HFSS, SIwave, Q3D, Maxwell, Icepak, EMC Plus) before planning large jobs.
