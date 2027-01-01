@@ -269,5 +269,11 @@
 - Engineering application: Stokes flux Φ=∮A·dl, 2D Az contours as B field lines and variable-permeability curl formulation for magnetostatic FEA. No external solver execution or measurement.
 - Six-question scored interactive check and PR-037 (four independent problems: scalar potential gradient, curl components, gauge/linked current topology, Stokes flux from Az difference) assigned; responses unverified. EM-03 presented 7/18, block 2 presented, next block 3. Next EM-03.8 — Lorentz Force (Sadiku §8.2).
 
+## 2027-01-01 — EM-03.8 Lorentz Force taught
+- Sadiku 7th ed. §8.2, printed pp. 349–361 verified in project PDF. Point-charge F=q(E+v×B), charge sign and right-hand rule, magnitude |q|vB sinθ, Tesla physical meaning, magnetic power Fm·v=0; derived nonrelativistic circular orbit radius mv/(|q|B) and cyclotron angular frequency, helical motion when parallel speed nonzero.
+- Derived volume force dF=(J×B)dV from carrier population and current density, line force dF=I dl×B, straight wire F=IL×B with uniform external B. Interactive analytic wire force model varying I, B, L and angle; example 5 A, 0.2 m, 0.8 T gives 0.8 N. Derived ideal parallel-wire force per length μ0 I1 I2/(2πd), attraction/repulsion; example 10 A each, d=10 mm gives 0.002 N/m.
+- Engineering application: axial current and radial air-gap B produce tangential force in machines, illustrative 390 mm active length, 0.8 T and 10 A yields 3.12 N per ideal conductor, not actual generator result; explained electrical energy supply vs point-particle magnetic work. No external FEA or measurement.
+- Six-question scored knowledge check and PR-038 (four independent problems: vector particle force, circular trajectory, wire force, parallel-wire forces) assigned; responses unverified. EM-03 presented 8/18. Next EM-03.9 — Magnetic Torque (Sadiku §8.3).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
