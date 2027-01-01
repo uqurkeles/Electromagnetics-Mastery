@@ -320,5 +320,11 @@
 - Electromechanical balance i dλ=dW+F dx, F=−∂W/∂x|λ=∂W'/∂x|i; linear F=i²/2·dL/dx; ideal single uniform gap attraction |F|=B²A/(2μ0) (0.5 T, 100 mm² → 9.95 N). Torque ∂W'/∂θ|i and single-winding linear expression, not general PM machine torque. Buck illustrative 50 µH, 9 A → 2.025 mJ stored. No external FEA or measurement; field-energy comparison planned.
 - Six-question scored check and PR-046 (stored energy, gap energy, nonlinear energy/co-energy, actuator force) assigned; responses unverified. EM-03 presented 16/18. Next EM-03.17 — Air Gap & Leakage Flux (Sadiku §§8.7, 8.10; applied extension).
 
+## 2027-01-02 — EM-03.17 Air Gap, Fringing & Leakage Flux taught
+- Sadiku 7th ed. §§8.7, 8.10–8.11 pp. 376–380, 392–395 checked in project PDF; applied design extensions explicitly distinguished. Derived effective permeability (lc+g)/(lc/μr+g), AL=L/N², ideal B-limited current NABlim/L, and inverse gap design g=μ0N²A/L−lc/μr. Example N=20, A=100 mm², lc=80 mm, μr=2000, L=100 µH yields g≈0.463 mm, B=0.25 T at 5 A, 6 A at chosen 0.3 T limit (not measured Isat). Interactive gap/turns/B-limit analytical model.
+- Distinguished fringing from leakage, illustrative geometric correction Ag,eff≈(a+g)(b+g) (heuristic, not universal); interactive corrected/uncorrected L; alternating fringing fields near copper can increase winding losses. Distributed-gap alternatives qualitatively discussed.
+- Common versus leakage flux linkage, derived ideal lossless short-secondary inductance Lsc,1=L1−M²/L2=L1(1−k²), distinguished equivalent measured leakage from individual primary leakage. Interactive k/L1 model; flyback example equivalent 2 µH and 5 A gives 25 µJ, 2.5 W at 100 kHz if fully dissipated per cycle. Proposed Maxwell comparisons of gap geometries, L-I and B/H; no external solver or measurement.
+- Six-question scored check and PR-047 (gap and AL, fringing correction, short-circuit inductance, flyback clamp energy) assigned; responses unverified. EM-03 presented 17/18, block 5 presented; next EM-03.18 — Maxwell Stress Tensor (Sadiku §8.11 force foundation, tensor applied extension), then cumulative assessment.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
