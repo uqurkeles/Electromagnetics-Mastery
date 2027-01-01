@@ -332,5 +332,9 @@
 - Eccentricity geometry visualization and qualitative unbalanced magnetic pull, proposed Maxwell mesh and contour convergence comparison; no external FEA or measurement.
 - Six-question scored check and PR-048 (traction, force integral, machine torque, eccentricity interpretation) assigned; responses unverified. EM-03 18/18 unique theory lessons presented, not mastery. Next task cumulative diagnostic; next formal theory EM-04.1 Faraday's Law after assessment/review.
 
+## 2027-01-02 — EM-03 cumulative diagnostic stage 1 assigned
+- 10-question interactive single-choice screening spanning magnetic sources/Biot–Savart, Ampère/H/B/flux, vector potential, Lorentz/loop torque/dipole, B-H/hysteresis/saturation, boundary conditions, magnetic circuits/air gap/energy, mutual/short-circuit inductance, co-energy force and Maxwell stress. Question mapping: Q1 source/field scaling; Q2 toroid H/B/flux; Q3 vector potential; Q4 coil moment/torque; Q5 B-H; Q6 boundaries; Q7 gap/energy; Q8 coupling/leakage; Q9 co-energy/force; Q10 stress components.
+- Suggested target 8/10 as screening only; no verified submitted score or individual responses. Request results/missed questions then selectively remediate, proceed to independent written derivation and proposed engineering applications. EM-04.1 follows review; no external FEA claimed.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
