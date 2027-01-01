@@ -240,5 +240,11 @@
 - Derived circular loop on-axis field from element direction, transverse cancellation and angular integration, Bz=mu0 N I a²/[2(a²+z²)^(3/2)] for closely coincident turns; at center B=mu0 NI/(2a), far along axis 1/z³. Example a=20 mm, N=10, I=2 A gives 628.3 microT at center, 222.1 microT at z=a. Interactive analytical loop model; finite-solenoid connection and PCB loop geometry, distinction from full-wave EMI. No FEA or measurement performed.
 - Six-question scored interactive test and PR-032 assigned, no learner response verified. EM-03 progress 2/18 taught; EM-02 earlier APPs and written assessment remain independent pending tasks. Next EM-03.3 — Ampère's Law (Sadiku §§7.3–7.4). 
 
+## 2027-01-01 — EM-03.3 Ampère's Law taught
+- Sadiku 7th ed. §§7.3–7.4, printed pp. 309–317 (section boundary verified in project PDF). Magnetostatic integral and differential forms, Stokes equivalence, enclosed signed free current, symmetry requirement for extracting H, zero circulation versus zero local field, comparison to Biot–Savart.
+- Derived infinite line H=I/(2πr), uniform DC cylindrical conductor interior H=Ir/(2πa²), exterior H=I/(2πr), limiting behavior and numerical example I=10 A, a=2 mm. Interactive analytical radial field model; infinite current sheet H=K/2 and ideal coaxial return-current cancellation. PCB return path/loop implications, no FEA or measurement claimed.
+- Six-question scored interactive check and PR-033 (four independent problems: solid-wire inside/outside H/B, signed enclosed currents, ideal coax, current-sheet fields) assigned; no answers or mastery verified.
+- Next EM-03.4 — Magnetic Field Intensity H. EM-03 presented 3/18. Earlier independent APPs and assessments remain pending.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.

@@ -2,10 +2,10 @@
 
 > This is the sole **live continuation record**. Historical “next” lines in SESSION_LOG are valid only for their dated entry. Do not append the entire log here.
 
-- Checked: **2026-12-27**
+- Checked: **2027-01-01**
 - Course: Electromagnetics Mastery; approved curriculum v1.0 (EM-01…EM-16), unchanged.
 - Primary source: Sadiku, Elements of Electromagnetics, 7th ed.
-- **Next theory lesson: EM-03.3 — Ampère's Law** (Sadiku §§7.3–7.4).
+- **Next theory lesson: EM-03.4 — Magnetic Field Intensity H**.
 - Active module EM-03; block 1 (EM-03.1–3.5); no restart required.
 - User is working on prior electrostatics gaps and EM-02-APP-01/02 in a separate chat; do not block this theory track or assume completion. Obtain actual evidence before changing their status.
 
@@ -14,12 +14,12 @@
 | --- | --- | --- | --- |
 | EM-01 | 14/14 | Cumulative test assigned; no verified score or independent written solutions | LAB-001/002/005/006 unverified; earlier code not executed here |
 | EM-02 | 16/16 + closure supplement | First diagnostic 8/10 (user screenshot); written/application stages pending | EM-02.12 educational FDM numerically checked; external APP-01/02 pending |
-| EM-03 | 2/18 (3.1 and 3.2; 3.1 revisit not double counted) | EM-03.1/3.2 quizzes and PR-031/032 assigned; no verified responses | No verified external solver run for this course |
+| EM-03 | 3/18 (3.1–3.3; 3.1 revisit not double counted) | EM-03.1–3.3 quizzes and PR-031–033 assigned; no verified responses | No verified external solver run for this course |
 | EM-04–16 | Not formally started | Pending | Plans only |
 
 ## Carry-forward priorities
 - EM-02 diagnostic Q1 misconception: dipole midpoint V=0 but E nonzero; Q2/Q3 correct, second wrong item not visible. Do not infer it.
-- PR-001–032 and notebook work remain independently unverified; exact full PR-002/003 question text not recovered. Use selective remediation instead of repeating 30 lessons.
+- PR-001–033 and notebook work remain independently unverified; exact full PR-002/003 question text not recovered. Use selective remediation instead of repeating 30 lessons.
 - EM-02-APP-01 capacitance/field analysis and EM-02-APP-02 grounded/floating shielding are the only immediate electrostatic practical exercises; detailed scopes in EXPERIMENTS.md.
 - EM-02 supplementary material presented: dipole, analytical 2D Laplace, microstrip fringing, high-k/piezo/supercapacitor. Advanced Fourier BVP and multi-boundary images practice optional; specialized graphene/RF MEMS deferred. User requested further work in a different chat; no verified outcome.
 - No verified external FEA/full-wave solver runs, physical measurements or compliance results in this course. Educational FDM in EM-02.12 is separately evidenced. Prior MAG-05 or PCB Debug Lab projects may be reused only with independently checked artifacts, not counted here by default.
