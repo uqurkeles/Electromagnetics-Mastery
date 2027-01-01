@@ -5,8 +5,8 @@
 - Checked: **2027-01-02**
 - Course: Electromagnetics Mastery; approved curriculum v1.0 (EM-01…EM-16), unchanged.
 - Primary source: Sadiku, Elements of Electromagnetics, 7th ed.
-- **Next task: EM-03 cumulative diagnostic assessment** (all 18 theory lessons presented). Next theory module after review: EM-04.1 — Faraday's Law (Sadiku ch. 9).
-- Active module EM-03; blocks 1–6 theory presented; cumulative assessment pending, practical and written evidence unverified; no restart required.
+- **Next task: EM-03 cumulative diagnostic stage 1 — await learner's 10-question test results** (all 18 theory lessons presented; written and application stages follow). Next theory module after review: EM-04.1 — Faraday's Law (Sadiku ch. 9).
+- Active module EM-03; blocks 1–6 theory presented; cumulative stage 1 assigned; results pending, practical and written evidence unverified; no restart required.
 - User is working on prior electrostatics gaps and EM-02-APP-01/02 in a separate chat; do not block this theory track or assume completion. Obtain actual evidence before changing their status.
 
 ## Progress (unique lessons presented, not mastery)
@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | EM-01 | 14/14 | Cumulative test assigned; no verified score or independent written solutions | LAB-001/002/005/006 unverified; earlier code not executed here |
 | EM-02 | 16/16 + closure supplement | First diagnostic 8/10 (user screenshot); written/application stages pending | EM-02.12 educational FDM numerically checked; external APP-01/02 pending |
-| EM-03 | 18/18 (3.1–3.18; 3.1 revisit not double counted) | EM-03.1–3.18 quizzes and PR-031–048 assigned; no verified responses; cumulative assessment pending | No verified external solver run for this course |
+| EM-03 | 18/18 (3.1–3.18; 3.1 revisit not double counted) | EM-03.1–3.18 quizzes and PR-031–048 assigned; no verified responses; 10-question cumulative stage 1 assigned; score pending | No verified external solver run for this course |
 | EM-04–16 | Not formally started | Pending | Plans only |
 
 ## Carry-forward priorities
