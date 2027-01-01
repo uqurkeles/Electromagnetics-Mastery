@@ -314,5 +314,11 @@
 - Introduced internal/external and partial inductances, loop L=Lp1+Lp2−2Mp for same referenced direction and opposite physical currents; close return reduces loop L in comparable geometry. Buck example 10 A change over 20 ns and 20 nH yields 10 V inductive contribution, not measured or simulated switching peak. Q3D/LTspice link planned, no solver or measurement executed.
 - Six-question scored assessment and PR-045 (self L, gap comparison, mutual coupling, PCB loop inductance) assigned; responses unverified. EM-03 presented 15/18, next EM-03.16 — Magnetic Energy & Co-energy (Sadiku §8.9).
 
+## 2027-01-02 — EM-03.16 Magnetic Energy & Co-energy taught
+- Sadiku 7th ed. §8.9 pp. 384–391 checked in project PDF; co-energy and electromechanical derivatives explicitly derived as extension, not attributed to textbook chapter. Derived fixed-geometry lossless reversible W=∫i dλ from terminal power and v=dλ/dt; linear W=LI²/2; uniform-core w=∫H dB and linear w=B·H/2=B²/(2μ), integrated over field volume.
+- Energy distribution in ideal equal-area gapped core: wg/wc=μr at same B, Wg/Wc=μr g/lc; interactive current/gap/permeability model, clarified adding gap at fixed current decreases total W in linear model while allowing higher energy at saturation-limited B. Reversible co-energy W'=∫λ di=iλ−W; interactive λ-i piecewise-linear saturation model (4 mH before 1 A, 1 mH afterwards) and linear case; hysteresis distinction.
+- Electromechanical balance i dλ=dW+F dx, F=−∂W/∂x|λ=∂W'/∂x|i; linear F=i²/2·dL/dx; ideal single uniform gap attraction |F|=B²A/(2μ0) (0.5 T, 100 mm² → 9.95 N). Torque ∂W'/∂θ|i and single-winding linear expression, not general PM machine torque. Buck illustrative 50 µH, 9 A → 2.025 mJ stored. No external FEA or measurement; field-energy comparison planned.
+- Six-question scored check and PR-046 (stored energy, gap energy, nonlinear energy/co-energy, actuator force) assigned; responses unverified. EM-03 presented 16/18. Next EM-03.17 — Air Gap & Leakage Flux (Sadiku §§8.7, 8.10; applied extension).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
