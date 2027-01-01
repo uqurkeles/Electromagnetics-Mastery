@@ -257,5 +257,11 @@
 - Engineering connections: integrate normal air-gap B over one pole surface of synchronous generator, cylindrical area Rg Lstack dθ; flux linkage λ=NΦ when all turns link same flux; fixed-coil Faraday preview. Illustrations analytical/conceptual, no FEA or physical test performed and no actual generator result claimed.
 - Six-question scored knowledge check and PR-035 (four independent problems: signed uniform flux, flux linkage, nonuniform rectangular-loop flux, closed-surface flux/Gauss interpretation) assigned; responses unverified. EM-03 presented 5/18; block 1 presented, next block 2. Next EM-03.6 — Magnetic Permeability, Sadiku §§8.5–8.6. Earlier assessments and separate electrostatic APP evidence remain pending.
 
+## 2027-01-01 — EM-03.6 Magnetic Permeability taught
+- Sadiku 7th ed. §§8.5–8.6, printed pp. 368–376 verified in project PDF. Physical consequences of B, microscopic moment/domain response, M=χmH under linear isotropic assumption, μr=1+χm, μ=μ0μr, B=μH; material classifications and conductivity distinction.
+- Interactive linear B-H model varying H and μr; illustrative comparison H=200 A/m for μr=1,10,100,1000. Introduced secant and differential permeability separately; detailed hysteresis/material treatment deferred to EM-03.11–12.
+- Derived ideal gapped-core estimate B=μ0 NI/(lc/μr+g) from Ampère and equal flux/cross section; lc=100 mm, μr=1000, NI=10 A-turn gives 125.66 mT ungapped and 20.94 mT at g=0.5 mm. Assumes linear homogeneous core, no leakage or fringing, fixed current; actual design and energy deferred. No external FEA or measurement.
+- Six-question scored quiz and PR-036 (four independent problems: susceptibility/permeability, comparing linear B values, gap effect, interpretation of differential slope) assigned, responses unverified. EM-03 presented 6/18. Next EM-03.7 — Magnetic Scalar & Vector Potentials (Sadiku §§7.7–7.8).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
