@@ -308,5 +308,11 @@
 - Generator engineering connection: illustrative 0.8 T and 5 mm gap requires 3183 At per gap or 6366 At for two identical gaps; not actual measured/simulated generator data. No external FEA or measurement.
 - Six-question scored knowledge check and PR-044 (closed core, air gap, parallel branches, nonlinear B-H) assigned; responses unverified. EM-03 presented 14/18, active block 5. Next EM-03.15 — Self & Mutual Inductance (Sadiku §8.8).
 
+## 2027-01-02 — EM-03.15 Self & Mutual Inductance taught
+- Sadiku 7th ed. §8.8 pp. 381–384 checked in project PDF; Paul Inductance: Loop and Partial §5.1–5.2 source map. Flux linkage sum over turns and uniform NΦ approximation; linear L=λ/I, derived L=μN²A/l=N²/ℛ from Ampère and constitutive relation. Explained Faraday/Lenz and passive terminal voltage v=dλ/dt=Ldi/dt, nonlinear differential versus secant inductance. Faraday treated as preview of EM-04.1, not independent derivation.
+- Interactive constant-voltage ideal current ramp varying L and v. Mutual flux notation, M21=N2Φ21/I1, reciprocal M12=M21, common-path ideal M=N1N2/ℛ, k=|M|/sqrt(L1L2), dot convention and coupled inductance matrix. Interactive linear k/L2/di1dt open-secondary voltage model; field drawing schematic, not a solver.
+- Introduced internal/external and partial inductances, loop L=Lp1+Lp2−2Mp for same referenced direction and opposite physical currents; close return reduces loop L in comparable geometry. Buck example 10 A change over 20 ns and 20 nH yields 10 V inductive contribution, not measured or simulated switching peak. Q3D/LTspice link planned, no solver or measurement executed.
+- Six-question scored assessment and PR-045 (self L, gap comparison, mutual coupling, PCB loop inductance) assigned; responses unverified. EM-03 presented 15/18, next EM-03.16 — Magnetic Energy & Co-energy (Sadiku §8.9).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
