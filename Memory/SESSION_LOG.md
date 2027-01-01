@@ -302,5 +302,11 @@
 - Interactive local linear boundary model with B1=50 mT, permeability ratio and angle controls; direction arrows not magnitude-scaled. Worked z=0 example μ1=2μ0, μ2=10μ0, H1=(3,0,4) A/m gives H2=(3,0,0.8) A/m, B1=μ0(6,0,8), B2=μ0(30,0,8). Normal B≈10.05 µT. Example ideal perpendicular core-air interface B=0.1 T, μr=1000 gives Hcore≈79.58, Hair≈79577.47 A/m; links to generator gap and magnetic shielding (qualitative, no generator simulation or measurement). No FEA run.
 - Six-question scored check and PR-043 (planar and inclined boundary vector calculations, air gap H, shield saturation interpretation) assigned; responses unverified. EM-03 presented 13/18, block 4 presented. Next EM-03.14 — Magnetic Circuits (Sadiku §8.8).
 
+## 2027-01-02 — EM-03.14 Magnetic Circuits taught
+- Corrected previous lesson's source mapping: Sadiku 7th ed. §8.10, printed pp. 392–394, not §8.8. Derived MMF NI, reluctance l/(μA), flux Φ=NI/ℛ from Ampère's law, material relation, and flux integral for uniform cross-section; permeance, electric/magnetic circuit analogy and distinction from resistive dissipation. Series and parallel circuits from flux conservation and MMF drops; linear assumptions.
+- Derived ideal equal-area gapped-core B=μ0NI/(lc/μr+g). Interactive analytical model varying NI, gap and μr; N=100, I=0.2 A, lc=100 mm, A=100 mm², μr=1000, g=0.5 mm gives ℛc=795775 A/Wb, ℛg=3978874 A/Wb, Φ=4.189 µWb, B=41.89 mT, compared with 251.33 mT ungapped. Nonlinear B-H solution via sum of H(B)l. Leakage/fringing/saturation excluded from linear example.
+- Generator engineering connection: illustrative 0.8 T and 5 mm gap requires 3183 At per gap or 6366 At for two identical gaps; not actual measured/simulated generator data. No external FEA or measurement.
+- Six-question scored knowledge check and PR-044 (closed core, air gap, parallel branches, nonlinear B-H) assigned; responses unverified. EM-03 presented 14/18, active block 5. Next EM-03.15 — Self & Mutual Inductance (Sadiku §8.8).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
