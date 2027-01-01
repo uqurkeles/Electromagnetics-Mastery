@@ -291,5 +291,11 @@
 - Applications: qualitative power ferrite, laminated electrical steel and powder-core selection for converter/machine; real B-H, bias, loss and temperature data required. No specific material datasheet, FEA or measurement claimed.
 - Six-question interactive check and PR-041 (moment density, toroid H/M/B, uniformly magnetized cylinder bound currents, material selection) assigned; results unverified. EM-03 presented 11/18, next EM-03.12 — B-H Curves, Hysteresis & Saturation (Sadiku §8.6).
 
+## 2027-01-02 — EM-03.12 B-H Curves, Hysteresis & Saturation taught
+- Sadiku 7th ed. §8.6 pp. 373–375 checked in project PDF. Initial magnetization curve, domain response, saturation M→Ms with B still increasing at asymptotic slope μ0; secant B/H versus differential dB/dH and small-signal implications. Interactive reversible tanh saturation and parameterized closed-loop illustrations (not measured material curves). Remanent B, normal coercive H, distinction from intrinsic coercivity; corrected textbook p. 374 wording: low coercivity is magnetically soft, not hard.
+- Derived cycle energy density ∮H dB via ideal closed-core terminal voltage, current and volume; P=f Vc ∮H dB for repeated identical loops. Example 20 J/m³, 4 cm³, 50 kHz gives 4 W. Interactive numerical loop area model with fixed loop shape versus frequency, not dynamic core-loss prediction.
+- After interrupted previous response, finished engineering example: derived ideal ungapped uniform-core differential inductance N²Ac/lm·dB/dH and constant-voltage current ramp di/dt=v/Ldiff. Two-region illustrative interactive current ramp with 100 µH before saturation, variable post-saturation L, initial 2 A; 100 to 20 µH raises slope fivefold. Distinguished Isat vs RMS thermal rating; no real converter, FEA, measurement or material datasheet result claimed.
+- Six-question scored check and PR-042 (secant/differential B-H calculation, hysteresis power, saturation current slope, motor stator vs magnet selection) assigned; responses unverified. EM-03 presented 12/18. Next EM-03.13 — Magnetic Boundary Conditions (Sadiku §8.7).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
