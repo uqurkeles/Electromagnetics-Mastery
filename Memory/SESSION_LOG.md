@@ -275,5 +275,10 @@
 - Engineering application: axial current and radial air-gap B produce tangential force in machines, illustrative 390 mm active length, 0.8 T and 10 A yields 3.12 N per ideal conductor, not actual generator result; explained electrical energy supply vs point-particle magnetic work. No external FEA or measurement.
 - Six-question scored knowledge check and PR-038 (four independent problems: vector particle force, circular trajectory, wire force, parallel-wire forces) assigned; responses unverified. EM-03 presented 8/18. Next EM-03.9 — Magnetic Torque (Sadiku §8.3).
 
+## 2027-01-02 — EM-03.9 Magnetic Torque taught
+- Sadiku 7th ed. §8.3, printed pp. 361–363 verified in project PDF. Torque r×F, force couple with zero net force but nonzero torque; derived planar N-turn loop torque NISB sinθ from Lorentz forces and projected moment arms in uniform external B. Dipole moment m=NIS n and τ=m×B; angle between normal and B. Example N=100, I=2 A, S=0.002 m², B=0.8 T, θ=30° yields τ=0.16 N·m.
+- Interactive ideal coil cross-section and normalized torque-angle plot varying N, I, B, θ. Discussed fixed dipole interaction energy U=−m·B, alignment as stable equilibrium, anti-alignment unstable. Brushed commutation, BLDC/PMSM inverter and q-axis torque concept (not a full machine model), mechanical power P=τω example 2 N·m at 1500 rpm yields 314.16 W. No external FEA or measurements.
+- Six-question scored knowledge check and PR-039 (three independent problems: loop torque, vector direction, force couple and commutation) assigned; responses unverified. EM-03 presented 9/18. Next EM-03.10 — Magnetic Dipoles (Sadiku §8.4).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
