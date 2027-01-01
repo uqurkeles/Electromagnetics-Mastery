@@ -285,5 +285,11 @@
 - Interactive ideal dipole field and on-axis exact circular-loop vs dipole relative error models; numerical example 5 A, 2 cm² gives m=0.001 A·m², axial approximation 1.6 µT at 5 cm and 0.2 µT at 10 cm. PCB hot-loop comparison 10 A and 100 vs 10 mm² gives 0.2 vs 0.02 µT at 10 cm on axis in ideal dipole model; not actual converter EMI or compliance. No external FEA or measurement.
 - Previous response interrupted after theory; closure delivered in next turn: notebook summary, six-question scored check, PR-040 (coil moment/fields, axial approximation errors, PCB loop reduction). No responses verified. EM-03 presented 10/18, block 3 presented. Next EM-03.11 — Ferromagnetic Materials & Magnetization (Sadiku §§8.5–8.6).
 
+## 2027-01-02 — EM-03.11 Ferromagnetic Materials & Magnetization taught
+- Sadiku 7th ed. §§8.5–8.6, printed pp. 368–375 verified in project PDF. Magnetization as net magnetic moment per unit volume; exchange interaction, domains/domain-wall motion and moment rotation, ferrimagnetic/antiferromagnetic distinction and Curie temperature. Interactive two-direction domain population illustration M=Ms(2f−1), not a dynamical or hysteretic material model.
+- Derived bound volume/surface currents Jb=curl M and Kb=M×n via integrated dipole vector potential, then B=μ0(H+M) from total current and definition of H. Linear isotropic M=χmH and μr=1+χm; local H can depend on geometry and material. Ideal closed toroid example N=100, I=0.1 A, lm=0.1 m, assumed μr=1000 gives H=100 A/m, M=99900 A/m, B=0.125664 T. Surface current illustration clockwise viewed from page corresponds to moments into page (central dots should be crosses).
+- Applications: qualitative power ferrite, laminated electrical steel and powder-core selection for converter/machine; real B-H, bias, loss and temperature data required. No specific material datasheet, FEA or measurement claimed.
+- Six-question interactive check and PR-041 (moment density, toroid H/M/B, uniformly magnetized cylinder bound currents, material selection) assigned; results unverified. EM-03 presented 11/18, next EM-03.12 — B-H Curves, Hysteresis & Saturation (Sadiku §8.6).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
