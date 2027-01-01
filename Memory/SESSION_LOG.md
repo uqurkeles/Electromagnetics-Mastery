@@ -263,5 +263,11 @@
 - Derived ideal gapped-core estimate B=μ0 NI/(lc/μr+g) from Ampère and equal flux/cross section; lc=100 mm, μr=1000, NI=10 A-turn gives 125.66 mT ungapped and 20.94 mT at g=0.5 mm. Assumes linear homogeneous core, no leakage or fringing, fixed current; actual design and energy deferred. No external FEA or measurement.
 - Six-question scored quiz and PR-036 (four independent problems: susceptibility/permeability, comparing linear B values, gap effect, interpretation of differential slope) assigned, responses unverified. EM-03 presented 6/18. Next EM-03.7 — Magnetic Scalar & Vector Potentials (Sadiku §§7.7–7.8).
 
+## 2027-01-01 — EM-03.7 Magnetic Scalar & Vector Potentials taught
+- Sadiku 7th ed. §§7.7–7.8, printed pp. 320–327 verified in project PDF. H=−∇Vm locally in current-free region; single-valued potential requires suitable topology, wire exterior example Vm=−Iφ/(2π)+C, nonzero linked circulation. Magnetic potential drop example 20 A over 1 mm gives H=20 kA/m, B≈25.13 mT in air.
+- B=∇×A from solenoidal B and vector identity, A units Wb/m, component example Az=−0.2x gives By=0.2 T. Interactive analytical Az=−B0x+C model; gauge transformation A'=A+∇f preserves B; Coulomb gauge ∇·A=0. Derived homogeneous-medium vector Poisson ∇²A=−μJ and free-space integral solution to Biot–Savart via curl; Ampère consistency via Stokes, not independent empirical proof.
+- Engineering application: Stokes flux Φ=∮A·dl, 2D Az contours as B field lines and variable-permeability curl formulation for magnetostatic FEA. No external solver execution or measurement.
+- Six-question scored interactive check and PR-037 (four independent problems: scalar potential gradient, curl components, gauge/linked current topology, Stokes flux from Az difference) assigned; responses unverified. EM-03 presented 7/18, block 2 presented, next block 3. Next EM-03.8 — Lorentz Force (Sadiku §8.2).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
