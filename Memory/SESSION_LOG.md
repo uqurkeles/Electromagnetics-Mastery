@@ -246,5 +246,10 @@
 - Six-question scored interactive check and PR-033 (four independent problems: solid-wire inside/outside H/B, signed enclosed currents, ideal coax, current-sheet fields) assigned; no answers or mastery verified.
 - Next EM-03.4 — Magnetic Field Intensity H. EM-03 presented 3/18. Earlier independent APPs and assessments remain pending.
 
+## 2027-01-01 — EM-03.4 Magnetic Field Intensity H taught
+- Sadiku 7th ed. §§7.2–7.4 (pp. 298–316), §7.5 intro and §8.5 magnetization (pp. 368–371, conceptual preview); project PDF section/page references checked. Distinguished H, B, M; macroscopic H=B/μ0−M and linear isotropic B=μH, susceptibility; H is not universally independent of material/geometry. Revisited the imaginary Ampère integration path.
+- Derived long ideal solenoid H=NI/L and uniformly wound ideal toroid H=NI/(2πr) from circulation and symmetry; MMF NI with units A-turn. Worked example N=200, I=0.5 A, L=100 mm gives H=1000 A/m and air B≈1.257 mT. Interactive analytic toroid model varying turns, current, radius and linear relative permeability; no FEA or measurements. Discussed B-H slope, saturation and converter inductor consequences conceptually; full material treatment deferred.
+- Six-question scored interactive knowledge check and PR-034 (four independent problems: solenoid H/B, toroid radial variation, ideal permeability comparison, engineering saturation interpretation) assigned, no verified results. EM-03 lessons presented 4/18. Next EM-03.5 — Magnetic Flux Density B & Magnetic Flux (Sadiku §7.5). Prior assessments and separate electrostatic APP work remain pending verification.
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
