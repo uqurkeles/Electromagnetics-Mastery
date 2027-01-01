@@ -336,5 +336,11 @@
 - 10-question interactive single-choice screening spanning magnetic sources/Biot–Savart, Ampère/H/B/flux, vector potential, Lorentz/loop torque/dipole, B-H/hysteresis/saturation, boundary conditions, magnetic circuits/air gap/energy, mutual/short-circuit inductance, co-energy force and Maxwell stress. Question mapping: Q1 source/field scaling; Q2 toroid H/B/flux; Q3 vector potential; Q4 coil moment/torque; Q5 B-H; Q6 boundaries; Q7 gap/energy; Q8 coupling/leakage; Q9 co-energy/force; Q10 stress components.
 - Suggested target 8/10 as screening only; no verified submitted score or individual responses. Request results/missed questions then selectively remediate, proceed to independent written derivation and proposed engineering applications. EM-04.1 follows review; no external FEA claimed.
 
+## 2027-01-02 — EM-04.1 Faraday's Law taught
+- User explicitly started EM-04 before submitting EM-03 cumulative diagnostic results; keep EM-03 score/written/application evidence pending. Sadiku 7th ed. §9.2 pp. 422–423 and early §9.3 pp. 424–425 checked for induction and fixed-loop field form. Faraday experimental law, EMF units, flux linkage; distinction B amplitude vs derivative and Lenz direction opposing flux change, induced E exists without conductor. Uniform moving geometry flux derivative introduced, motional mechanism deferred to EM-04.2.
+- Derived sinusoidal EMF and 4.44 RMS factor (sinusoidal only), interactive amplitude/frequency/turns/phase model; fixed-loop integral and differential curl E=−∂B/∂t via Stokes. Ideal confined uniform axial B example Eφ=−r/2 dB/dt inside and −a²/(2r)dB/dt outside; explained nonconservative circulation, scalar/vector potential E=−∇V−∂A/∂t, measurement loop dependence.
+- Buck illustrative victim loop 10 mm² and normal mean B change 1 mT over 20 ns gives 0.5 V EMF, 1 mm² gives 0.05 V at same applied field; not actual ADC noise/measurement or FEA.
+- Six-question scored check and PR-049 (flux ramp, sinusoidal EMF, circular E, Lenz and PCB pickup) assigned; responses unverified. EM-04 1/28, block 1 active. Next EM-04.2 — Transformer & Motional EMF (Sadiku §9.3).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
