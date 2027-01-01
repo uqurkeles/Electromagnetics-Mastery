@@ -297,5 +297,10 @@
 - After interrupted previous response, finished engineering example: derived ideal ungapped uniform-core differential inductance N²Ac/lm·dB/dH and constant-voltage current ramp di/dt=v/Ldiff. Two-region illustrative interactive current ramp with 100 µH before saturation, variable post-saturation L, initial 2 A; 100 to 20 µH raises slope fivefold. Distinguished Isat vs RMS thermal rating; no real converter, FEA, measurement or material datasheet result claimed.
 - Six-question scored check and PR-042 (secant/differential B-H calculation, hysteresis power, saturation current slope, motor stator vs magnet selection) assigned; responses unverified. EM-03 presented 12/18. Next EM-03.13 — Magnetic Boundary Conditions (Sadiku §8.7).
 
+## 2027-01-02 — EM-03.13 Magnetic Boundary Conditions taught
+- Sadiku 7th ed. §8.7 pp. 376–380 consulted in project PDF. Normal/tangential projection, Gauss pillbox derivation B1n=B2n, Ampère infinitesimal loop derivation n×(H2−H1)=Kf (n from 1 to 2), distinction free and bound currents. Ht continuous if Kf=0; linear isotropic implications for Hn and Bt; derived tanθ2=(μ2/μ1)tanθ1, angles from normal, not wave refraction.
+- Interactive local linear boundary model with B1=50 mT, permeability ratio and angle controls; direction arrows not magnitude-scaled. Worked z=0 example μ1=2μ0, μ2=10μ0, H1=(3,0,4) A/m gives H2=(3,0,0.8) A/m, B1=μ0(6,0,8), B2=μ0(30,0,8). Normal B≈10.05 µT. Example ideal perpendicular core-air interface B=0.1 T, μr=1000 gives Hcore≈79.58, Hair≈79577.47 A/m; links to generator gap and magnetic shielding (qualitative, no generator simulation or measurement). No FEA run.
+- Six-question scored check and PR-043 (planar and inclined boundary vector calculations, air gap H, shield saturation interpretation) assigned; responses unverified. EM-03 presented 13/18, block 4 presented. Next EM-03.14 — Magnetic Circuits (Sadiku §8.8).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
