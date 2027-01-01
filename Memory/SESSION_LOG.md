@@ -280,5 +280,10 @@
 - Interactive ideal coil cross-section and normalized torque-angle plot varying N, I, B, θ. Discussed fixed dipole interaction energy U=−m·B, alignment as stable equilibrium, anti-alignment unstable. Brushed commutation, BLDC/PMSM inverter and q-axis torque concept (not a full machine model), mechanical power P=τω example 2 N·m at 1500 rpm yields 314.16 W. No external FEA or measurements.
 - Six-question scored knowledge check and PR-039 (three independent problems: loop torque, vector direction, force couple and commutation) assigned; responses unverified. EM-03 presented 9/18. Next EM-03.10 — Magnetic Dipoles (Sadiku §8.4).
 
+## 2027-01-02 — EM-03.10 Magnetic Dipoles taught
+- Sadiku 7th ed. §8.4 printed pp. 363–368 verified in private project PDF. Current-loop moment m=NIS n, permanent magnet analogy and atomic orbital/spin moments; derived far-source vector potential via expansion of inverse distance and cancellation of closed-loop zeroth term, then B via spherical curl. Axial and equatorial dipole fields, 1/r³ magnetostatic decay, direction and validity r≫a.
+- Interactive ideal dipole field and on-axis exact circular-loop vs dipole relative error models; numerical example 5 A, 2 cm² gives m=0.001 A·m², axial approximation 1.6 µT at 5 cm and 0.2 µT at 10 cm. PCB hot-loop comparison 10 A and 100 vs 10 mm² gives 0.2 vs 0.02 µT at 10 cm on axis in ideal dipole model; not actual converter EMI or compliance. No external FEA or measurement.
+- Previous response interrupted after theory; closure delivered in next turn: notebook summary, six-question scored check, PR-040 (coil moment/fields, axial approximation errors, PCB loop reduction). No responses verified. EM-03 presented 10/18, block 3 presented. Next EM-03.11 — Ferromagnetic Materials & Magnetization (Sadiku §§8.5–8.6).
+
 ## Future entries
 Record dated course section, exact concepts/derivations/problems actually completed, tool/models/results, any unresolved questions and precise continuation point.
