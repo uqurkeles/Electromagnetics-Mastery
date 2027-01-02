@@ -4,10 +4,10 @@
 
 - Checked: **2027-01-02**
 - Course: Electromagnetics Mastery; approved curriculum v1.0 (EM-01…EM-16), lesson numbering unchanged. Primary source: Sadiku, Elements of Electromagnetics, 7th ed.
-- **Next theory lesson: EM-04.4 — Four Maxwell Equations** (Sadiku §9.5, printed pp. 436–438; verify lesson source). Next independent exercise ID: **PR-052**.
-- Active theory: EM-04, block 1; EM-04.1 revisited and EM-04.2–4.3 presented (2027-01-02). User chose to continue EM-04 before submitting EM-03 cumulative diagnostic outcome.
-- **Parallel APP track:** EM-02-APP-01/02 and proposed EM-03-APP-01/02/03 case specifications are in EXPERIMENTS.md. No verified completed result or exact ongoing subcase yet. If learner asks for APP work, follow the specified ID; don't move the live theory pointer or automatically restart. If learner says "devam" in a theory chat, use EM-04.4.
-- Most recent lesson: EM-04.3 (displacement current, dielectric polarization/vacuum term, capacitor two-surface Ampère paradox, free-charge continuity, Ampère–Maxwell equation, RC charging, AC Jd/Jc ratio and parasitic capacitive coupling). Next: unify the four Maxwell equations in integral and differential forms.
+- **Next theory lesson: EM-04.5 — Time Variation** (Sadiku §9.6 time-varying potentials, printed pp. 439–440, with dynamic field/time-scale context; verify source and scope before lesson). Next independent exercise ID: **PR-053**.
+- Active theory: EM-04, block 1; EM-04.1 revisited and EM-04.2–4.4 presented (2027-01-02). User chose to continue EM-04 before submitting EM-03 cumulative diagnostic outcome.
+- **Parallel APP track:** EM-02-APP-01/02 and proposed EM-03-APP-01/02/03 case specifications are in EXPERIMENTS.md. No verified completed result or exact ongoing subcase yet. If learner asks for APP work, follow the specified ID; don't move the live theory pointer or automatically restart. If learner says "devam" in a theory chat, use EM-04.5.
+- Most recent lesson: EM-04.4 (four Maxwell equations, divergence/curl and integral/differential forms, constitutive relations, Lorentz force, dynamic boundary conditions, capacitor H from displacement current and local field consistency; solver selection context). Next: time variation and time-varying potentials; phasors follow at EM-04.6.
 
 ## Progress (unique lessons presented, not mastery)
 | Module | Lessons presented | Assessment | Practical evidence |
@@ -15,15 +15,15 @@
 | EM-01 | 14/14 | 20-question cumulative test assigned; no verified score or independent written solutions | LAB-001/002/005/006 unverified; earlier code not executed here |
 | EM-02 | 16/16 + closure supplement | First 10-question diagnostic 8/10 (user screenshot); written/application stages pending | EM-02.12 educational FDM numerically checked; APP-01/02 pending |
 | EM-03 | 18/18 (3.1 revisit counted once) | PR-031–048 and lesson quizzes assigned; 10-question cumulative stage 1 assigned, no verified score | APP-01/02/03 working plan saved, no verified external solves |
-| EM-04 | 3/28 (4.1–4.3) | EM-04.1–4.3 quizzes and PR-049–051 assigned; responses unverified | No verified external solver run |
+| EM-04 | 4/28 (4.1–4.4) | EM-04.1–4.4 quizzes and PR-049–052 assigned; responses unverified | No verified external solver run |
 | EM-05–16 | Not formally started | Pending | Plans only |
 
-Total: **51 distinct theory lessons presented** in EM-01…04. Do not confuse test question counts with taught lesson denominators.
+Total: **52 distinct theory lessons presented** in EM-01…04. Do not confuse test question counts with taught lesson denominators.
 
 ## Carry-forward priorities
 - EM-02 diagnostic Q1: dipole midpoint V=0 but E nonzero; Q2/Q3 correct, second wrong item not visible. EM-02 supplemental topics presented (dipole, analytical 2D Laplace, microstrip fringing, high-k/piezo/supercapacitor); optional advanced topics and gaps in OPEN_QUESTIONS.
 - EM-03 conceptual retrieval: H/B/M distinctions and magnetization, MMF/reluctance and the air-gap field, direction and projection in flux/Biot–Savart, return-field superposition, nonlinear inductance, magnetic energy vs co-energy. Use learner's previous questions as topics to check in APPs or diagnostic remediation, not as failed answers or a reason to reteach 18 lessons automatically.
-- PR-001–051, quiz responses except the evidenced EM-02 diagnostic, and notebook work remain independently unverified; exact full PR-002/003 question text not recovered. Use selective remediation after actual results rather than restarting entire modules.
+- PR-001–052, quiz responses except the evidenced EM-02 diagnostic, and notebook work remain independently unverified; exact full PR-002/003 question text not recovered. Use selective remediation after actual results rather than restarting entire modules.
 - No verified external FEA/full-wave solver runs, physical measurements or compliance results in this course; EM-02.12 educational FDM is distinct. Prior MAG-05, generator and PCB projects may be reused if actual artifacts/results are checked; no automatic completion credit.
 
 ## Mandatory teaching and continuity
