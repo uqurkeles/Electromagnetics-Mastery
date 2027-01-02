@@ -5,9 +5,9 @@
 - Checked: **2027-01-02**
 - Course: Electromagnetics Mastery; approved curriculum v1.0 (EM-01…EM-16), lesson numbering unchanged. Primary source: Sadiku, Elements of Electromagnetics, 7th ed.
 - **Next theory lesson: EM-04.2 — Transformer & Motional EMF** (Sadiku §9.3, begins at printed p. 424; §9.4 starts p. 433; verify exact pages for the lesson). Next independent exercise ID: **PR-050**.
-- Active theory: EM-04, block 1; EM-04.1 Faraday's Law presented. User chose to continue EM-04 before submitting EM-03 cumulative diagnostic outcome.
+- Active theory: EM-04, block 1; EM-04.1 Faraday's Law presented and revisited on explicit new-chat request (2027-01-02). User chose to continue EM-04 before submitting EM-03 cumulative diagnostic outcome.
 - **Parallel APP track:** EM-02-APP-01/02 and proposed EM-03-APP-01/02/03 case specifications are in EXPERIMENTS.md. No verified completed result or exact ongoing subcase yet. If learner asks for APP work, follow the specified ID; don't move the live theory pointer or automatically restart. If learner says "devam" in a theory chat, use EM-04.2.
-- Most recent lesson: EM-04.1 (Faraday/Lenz, flux linkage, 4.44 sinusoid factor, fixed-loop curl E, induced E inside/outside ideal confined B, nonconservative voltage path, PCB pickup). Next: distinguish induced electric field in a stationary conductor from q(v×B) motional mechanism and generalized flux rule; next EM-04.3 Displacement Current.
+- Most recent lesson: EM-04.1 revisit (Faraday/Lenz, flux linkage, 4.44 sinusoid factor, fixed-loop curl E, induced E inside/outside ideal confined B, nonconservative voltage path, PCB pickup and mutual coupling). New lesson check and PR-049 reinforcement assigned; no additional unique lesson or PR ID. Next: distinguish induced electric field in a stationary conductor from q(v×B) motional mechanism and generalized flux rule; next EM-04.3 Displacement Current.
 
 ## Progress (unique lessons presented, not mastery)
 | Module | Lessons presented | Assessment | Practical evidence |
@@ -15,7 +15,7 @@
 | EM-01 | 14/14 | 20-question cumulative test assigned; no verified score or independent written solutions | LAB-001/002/005/006 unverified; earlier code not executed here |
 | EM-02 | 16/16 + closure supplement | First 10-question diagnostic 8/10 (user screenshot); written/application stages pending | EM-02.12 educational FDM numerically checked; APP-01/02 pending |
 | EM-03 | 18/18 (3.1 revisit counted once) | PR-031–048 and lesson quizzes assigned; 10-question cumulative stage 1 assigned, no verified score | APP-01/02/03 working plan saved, no verified external solves |
-| EM-04 | 1/28 (4.1) | EM-04.1 quiz and PR-049 assigned; responses unverified | No verified external solver run |
+| EM-04 | 1/28 (4.1, revisited) | EM-04.1 quizzes and PR-049/PR-049 reinforcement assigned; responses unverified | No verified external solver run |
 | EM-05–16 | Not formally started | Pending | Plans only |
 
 Total: **49 distinct theory lessons presented** in EM-01…04. Do not confuse test question counts with taught lesson denominators.
