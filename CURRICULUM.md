@@ -18,7 +18,7 @@ Learn electromagnetic field theory from Sadiku **in full conceptual scope**, the
 
 ### EM-03 — Magnetostatics & Magnetic Materials
 **Sadiku chapters 7–8.** 3.1 magnetic field origin; 3.2 Biot–Savart; 3.3 Ampère; 3.4 H; 3.5 B/flux; 3.6 permeability; 3.7 magnetic scalar/vector potential; 3.8 Lorentz force; 3.9 torque; 3.10 dipoles; 3.11 ferromagnetics; 3.12 B-H/hysteresis/saturation; 3.13 boundary conditions; 3.14 magnetic circuits; 3.15 self/mutual inductance; 3.16 energy/co-energy; 3.17 air gap/leakage; 3.18 Maxwell stress tensor.
-**Labs:** coil field, gapped inductor, magnetic sensors, PCB loops, 2.65 MVA synchronous generator.
+**Labs:** EM-03-APP-01 (current/return fields), EM-03-APP-02 (gapped core/inductor), EM-03-APP-03 (force/energy on the same core); see EXPERIMENTS.md for the working cases and optional coil coupling, sensor and existing 2.65 MVA synchronous-generator reuse. These are local APPs, not changes to lesson numbering or the 18 main experiments.
 
 ### EM-04 — Maxwell's Equations, Waves & Radiation
 **Sadiku chapters 9–13.** 4.1 Faraday; 4.2 transformer/motional EMF; 4.3 displacement current; 4.4 four Maxwell equations; 4.5 time variation; 4.6 phasors; 4.7 wave equation; 4.8 wavelength/frequency/velocity; 4.9 plane waves; 4.10 lossy media; 4.11 skin depth; 4.12 polarization; 4.13 Poynting vector; 4.14 reflection/refraction; 4.15 transmission-line theory; 4.16 distributed RLCG; 4.17 characteristic impedance; 4.18 standing waves/VSWR; 4.19 matching/Smith chart; 4.20 transients; 4.21 waveguides; 4.22 TEM/TE/TM; 4.23 cavities; 4.24 antenna operation; 4.25 dipole/monopole/loop; 4.26 near/far field; 4.27 gain/pattern; 4.28 arrays/Friis/radar.

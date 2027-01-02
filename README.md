@@ -11,7 +11,7 @@ This is a structured **learning and experiment repository**, not a claim that th
 | [CURRICULUM.md](CURRICULUM.md) | Agreed 16-module syllabus, exact EM-01…EM-16 codes, experiments and six capstone umbrellas |
 | [TEACHING_PROTOCOL.md](TEACHING_PROTOCOL.md) | Canonical eight-part lesson presentation and per-lesson save rule |
 | [REFERENCES.md](REFERENCES.md) | Textbooks, standards, vendor references and simulation tool map |
-| [EXPERIMENTS.md](EXPERIMENTS.md) | 18 main experiments and EM-02-APP-01/02 local practical checkpoints |
+| [EXPERIMENTS.md](EXPERIMENTS.md) | 18 main experiments; EM-02 and EM-03 foundation APP case specifications |
 | [PROJECTS.md](PROJECTS.md) | Six integrated project plans and cross-links to existing hardware |
 | [Memory/STATE.md](Memory/STATE.md) | Verified current position and next lesson |
 | [Memory/CONTEXT.md](Memory/CONTEXT.md) | Commands EM LOAD / EM SAVE / EM STATUS / EM SYNC |
@@ -35,7 +35,7 @@ An experiment should record the physical problem, the analytical model, geometry
 
 ## Getting started
 
-Read `Memory/STATE.md` for the sole live continuation point, `CURRICULUM.md` for approved numbering, `TEACHING_PROTOCOL.md` for the fixed presentation order, and the latest `Memory/SESSION_LOG.md` for dated evidence. Follow automatic EM LOAD/SAVE in `Memory/CONTEXT.md` before/after every lesson, including “devam”. Historical next lines do not override current STATE. Do not restart unless requested. Log teaching, scored assessments, independently solved problems and actual simulations/measurements separately.
+Start with `Memory/STATE.md` (sole live continuation point), `Memory/CONTEXT.md` (new-chat commands), `CURRICULUM.md` (approved numbering), and `TEACHING_PROTOCOL.md` (fixed lesson format). Read the latest relevant `Memory/SESSION_LOG.md` entries for dated evidence, not the entire growing log at each turn. For application work, open `EXPERIMENTS.md` and the relevant project scope. Follow automatic EM LOAD/SAVE in `Memory/CONTEXT.md` before/after every lesson, including “devam”. Historical next lines do not override current STATE. Do not restart unless requested. Log teaching, scored assessments, independently solved problems and actual simulations/measurements separately.
 
 ## Source and IP policy
 
